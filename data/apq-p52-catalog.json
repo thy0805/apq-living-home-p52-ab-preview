@@ -1,0 +1,2818 @@
+{
+  "schema": "apq-p52-web3d-catalog-2.0",
+  "pilot_scope": "Khu vực Bếp & Phòng Khách (liên thông Bàn ăn & Sảnh vào)",
+  "coordinate_system": "Three.js RH Y-up (glTF from Blender Z-up: x'=x, y'=z, z'=-y)",
+  "lm_range": 4.5,
+  "spawn_gl": {
+    "pos": [
+      4.35,
+      1.56,
+      -3.55
+    ],
+    "tgt": [
+      2.25,
+      1.28,
+      -5.85
+    ]
+  },
+  "walk_bounds_gl": {
+    "minX": 0.42,
+    "maxX": 8.05,
+    "minZ": -7.25,
+    "maxZ": -0.45
+  },
+  "colliders_gl": [
+    {
+      "id": "island",
+      "minX": 1.85,
+      "maxX": 3.85,
+      "minZ": -5.98,
+      "maxZ": -4.78
+    },
+    {
+      "id": "kitchen_west_tall",
+      "minX": 0.0,
+      "maxX": 0.78,
+      "minZ": -8.0,
+      "maxZ": -4.05
+    },
+    {
+      "id": "kitchen_north_counter",
+      "minX": 0.0,
+      "maxX": 5.65,
+      "minZ": -8.0,
+      "maxZ": -7.15
+    },
+    {
+      "id": "sofa",
+      "minX": 1.02,
+      "maxX": 3.72,
+      "minZ": -3.42,
+      "maxZ": -2.22
+    },
+    {
+      "id": "coffee_table",
+      "minX": 1.55,
+      "maxX": 3.22,
+      "minZ": -1.88,
+      "maxZ": -0.96
+    },
+    {
+      "id": "side_table",
+      "minX": 3.36,
+      "maxX": 3.95,
+      "minZ": -2.48,
+      "maxZ": -1.88
+    },
+    {
+      "id": "dining_table",
+      "minX": 5.65,
+      "maxX": 7.35,
+      "minZ": -6.45,
+      "maxZ": -4.65
+    },
+    {
+      "id": "wine_cabinet",
+      "minX": 5.95,
+      "maxX": 7.35,
+      "minZ": -8.0,
+      "maxZ": -7.12
+    },
+    {
+      "id": "foyer_shoe",
+      "minX": 7.05,
+      "maxX": 8.45,
+      "minZ": -0.52,
+      "maxZ": -0.0
+    },
+    {
+      "id": "east_partition_wall",
+      "minX": 8.22,
+      "maxX": 12.5,
+      "minZ": -8.5,
+      "maxZ": -0.0
+    }
+  ],
+  "placement_surfaces": [
+    {
+      "id": "island_top",
+      "name_vi": "Mặt đá đảo bếp",
+      "minX": 2.0,
+      "maxX": 3.72,
+      "minZ": -5.88,
+      "maxZ": -4.92,
+      "y": 0.852
+    },
+    {
+      "id": "kitchen_counter_n",
+      "name_vi": "Mặt bếp tường Bắc",
+      "minX": 0.72,
+      "maxX": 5.35,
+      "minZ": -7.92,
+      "maxZ": -7.36,
+      "y": 0.852
+    },
+    {
+      "id": "kitchen_counter_w",
+      "name_vi": "Mặt bếp tường Tây",
+      "minX": 0.08,
+      "maxX": 0.68,
+      "minZ": -7.4,
+      "maxZ": -5.75,
+      "y": 0.852
+    },
+    {
+      "id": "coffee_table",
+      "name_vi": "Bàn trà phòng khách",
+      "minX": 1.75,
+      "maxX": 3.05,
+      "minZ": -1.78,
+      "maxZ": -1.12,
+      "y": 0.415
+    },
+    {
+      "id": "dining_table",
+      "name_vi": "Mặt bàn ăn",
+      "minX": 5.95,
+      "maxX": 7.05,
+      "minZ": -6.25,
+      "maxZ": -4.85,
+      "y": 0.746
+    },
+    {
+      "id": "wine_top",
+      "name_vi": "Mặt tủ rượu",
+      "minX": 6.08,
+      "maxX": 7.22,
+      "minZ": -7.92,
+      "maxZ": -7.32,
+      "y": 0.865
+    }
+  ],
+  "camera_bookmarks": [
+    {
+      "id": "V0_OVERVIEW",
+      "title": "Toàn cảnh Khách – Bếp",
+      "short_title": "Toàn cảnh",
+      "pos_gl": [
+        5.45,
+        1.48,
+        -1.25
+      ],
+      "tgt_gl": [
+        2.35,
+        1.22,
+        -5.55
+      ],
+      "fov": 45.7473,
+      "lens_mm": 24.0,
+      "light": "DAYLIGHT"
+    },
+    {
+      "id": "V1_LIVING",
+      "title": "Phòng khách & Ban công TP.HCM",
+      "short_title": "Phòng khách",
+      "pos_gl": [
+        4.48,
+        1.38,
+        -1.38
+      ],
+      "tgt_gl": [
+        1.65,
+        1.34,
+        -3.15
+      ],
+      "fov": 42.5542,
+      "lens_mm": 26.0,
+      "light": "DAYLIGHT"
+    },
+    {
+      "id": "V2_ISLAND",
+      "title": "Đảo bếp & Trung tâm bếp",
+      "short_title": "Đảo bếp",
+      "pos_gl": [
+        4.55,
+        1.38,
+        -4.18
+      ],
+      "tgt_gl": [
+        2.25,
+        1.32,
+        -6.45
+      ],
+      "fov": 39.7607,
+      "lens_mm": 28.0,
+      "light": "DAYLIGHT"
+    },
+    {
+      "id": "V3_OVEN_FRIDGE",
+      "title": "Lò nướng, Tủ lạnh & Tủ đồ khô",
+      "short_title": "Lò & Tủ lạnh",
+      "pos_gl": [
+        2.42,
+        1.28,
+        -3.74
+      ],
+      "tgt_gl": [
+        0.42,
+        1.12,
+        -5.02
+      ],
+      "fov": 45.7473,
+      "lens_mm": 24.0,
+      "light": "DAYLIGHT"
+    },
+    {
+      "id": "V4_COOK_WASH",
+      "title": "Máy rửa chén, Ngăn kéo & Bếp nấu",
+      "short_title": "Rửa chén & Ngăn kéo",
+      "pos_gl": [
+        5.18,
+        1.28,
+        -5.82
+      ],
+      "tgt_gl": [
+        3.15,
+        0.68,
+        -7.38
+      ],
+      "fov": 45.7473,
+      "lens_mm": 24.0,
+      "light": "DAYLIGHT"
+    }
+  ],
+  "appliances": [
+    {
+      "instance_id": "I-T01-01-01",
+      "inst_object": "INST_I-T01-01-01",
+      "type_id": "T01",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Bếp từ",
+      "model": "MH03IN",
+      "sku": "520000123",
+      "dimensions": "590 × 510 × 60 mm, khoét 530 × 475, vùng Ø210/210/145",
+      "material": "Kính EuroKera",
+      "finish": "Đen chấm bi chìm, 3 vùng",
+      "clearance_note": "Counter cutout 530x475; 700mm clear vertical to T10 hood",
+      "world_center_bl": [
+        2.1,
+        7.66,
+        0.821
+      ],
+      "world_center_gl": [
+        2.1,
+        0.8206,
+        -7.66
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bật / tắt vùng nấu cảm ứng EuroKera"
+    },
+    {
+      "instance_id": "I-T02-01-01",
+      "inst_object": "INST_I-T02-01-01",
+      "type_id": "T02",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Lò nướng",
+      "model": "MOV659TC",
+      "sku": "600000470",
+      "dimensions": "595 × 575 × 595 mm, thân sâu 555, mặt 20, hộc theo hình rộng 564",
+      "material": "Kính ba lớp theo trang hãng",
+      "finish": "Đen, 70 L",
+      "clearance_note": "550mm front swing to X=1.20; 800mm aisle to island",
+      "world_center_bl": [
+        0.344,
+        5.4,
+        1.148
+      ],
+      "world_center_gl": [
+        0.3436,
+        1.1475,
+        -5.4
+      ],
+      "pivots": [
+        "PIV_AS-T02-01_DOOR",
+        "PIV_AS-T02-01_RACK",
+        "PIV_AS-T02-01_TRAY"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T02-01-01",
+      "interaction_hint": "Mở cửa lò nướng 3 lớp kính & kéo khay nướng + bật đèn khoang"
+    },
+    {
+      "instance_id": "I-T03-01-01",
+      "inst_object": "INST_I-T03-01-01",
+      "type_id": "T03",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Tủ lạnh",
+      "model": "MF246EBI",
+      "sku": "600001470",
+      "dimensions": "540 × 545 × 1.770 mm, hộc rộng 560, sâu tối thiểu 550, cao 1.782 +3 theo hình",
+      "material": "Vỏ và gioăng chưa rõ vật liệu. Có cánh gỗ bao ngoài theo trang hãng",
+      "finish": "Trắng, âm tủ, 236 L theo PDF và bảng thông số",
+      "clearance_note": "650mm front swing to X=1.30; integrated walnut doors attached",
+      "world_center_bl": [
+        0.349,
+        4.48,
+        0.964
+      ],
+      "world_center_gl": [
+        0.3495,
+        0.9637,
+        -4.48
+      ],
+      "pivots": [
+        "PIV_T03_CRISPER",
+        "PIV_T03_DOOR_FREEZER",
+        "PIV_T03_DOOR_FRIDGE"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T03-01-01",
+      "interaction_hint": "Mở cánh tủ lạnh trên, ngăn đông dưới & hộc rau củ"
+    },
+    {
+      "instance_id": "I-T04-01-01",
+      "inst_object": "INST_I-T04-01-01",
+      "type_id": "T04",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Chậu rửa bếp",
+      "model": "MS8812",
+      "sku": "810000022",
+      "dimensions": "800 × 500 × 223 mm, khoét 773 × 475. Hình hãng ghi 220, hố 340 × 340, lỗ vòi Ø35",
+      "material": "Inox 304",
+      "finish": "Hai hố, kèm hình rổ trượt",
+      "clearance_note": "Counter cutout 773x475; under-sink plumbing cavity clear",
+      "world_center_bl": [
+        3.6,
+        7.66,
+        0.711
+      ],
+      "world_center_gl": [
+        3.6,
+        0.711,
+        -7.66
+      ],
+      "pivots": [
+        "PIV_T04_BASKET"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T04-01-01",
+      "interaction_hint": "Trượt rổ rửa chậu inox 2 hố"
+    },
+    {
+      "instance_id": "I-T05-01-01",
+      "inst_object": "INST_I-T05-01-01",
+      "type_id": "T05",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Vòi bếp",
+      "model": "K94C",
+      "sku": "600000643",
+      "dimensions": "Bản vẽ cao 470, tầm với 220, đầu ra cao 225 mm. Bảng web ghi 232 mm",
+      "material": "Đồng thau",
+      "finish": "Chrome, nóng lạnh, dây rút",
+      "clearance_note": "Mounted on rear rim behind T04 bowls; 225mm spout clearance",
+      "world_center_bl": [
+        3.617,
+        7.796,
+        1.061
+      ],
+      "world_center_gl": [
+        3.6173,
+        1.061,
+        -7.7958
+      ],
+      "pivots": [
+        "PIV_T05_LEVER",
+        "PIV_T05_PULLOUT_HEAD",
+        "PIV_T05_SPOUT_SWIVEL"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T05-01-01",
+      "interaction_hint": "Xoay cổ vòi, gạt van & kéo rút đầu vòi dây"
+    },
+    {
+      "instance_id": "I-T06-01-01",
+      "inst_object": "INST_I-T06-01-01",
+      "type_id": "T06",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Nồi nấu lẩu",
+      "model": "SA26",
+      "sku": "SA26",
+      "dimensions": "Ø26 cm danh nghĩa. Thiếu đường kính đáy, cao và rộng qua quai",
+      "material": "Inox 304, nhôm, inox 430 theo hãng",
+      "finish": "Thân inox, hai quai tối màu, nắp theo ảnh",
+      "clearance_note": "Ready-to-cook on smoked walnut trivet on island; grip A/B clear",
+      "world_center_bl": [
+        1.697,
+        2.67,
+        0.492
+      ],
+      "world_center_gl": [
+        1.6967,
+        0.4924,
+        -2.6699
+      ],
+      "pivots": [
+        "PIV_AS-T06-01_LID"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T06-01-01",
+      "interaction_hint": "Cầm / di chuyển nồi lẩu inox SA26"
+    },
+    {
+      "instance_id": "I-T07-01-01",
+      "inst_object": "INST_I-T07-01-01",
+      "type_id": "T07",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Chảo",
+      "model": "SA121",
+      "sku": "SA121",
+      "dimensions": "Ø24 cm danh nghĩa. Thiếu cán, đáy và chiều sâu",
+      "material": "Inox 304, nhôm, inox 430",
+      "finish": "Inox, chảo chiên",
+      "clearance_note": "Stored cleanly on open island upper shelf bay",
+      "world_center_bl": [
+        2.327,
+        5.429,
+        0.611
+      ],
+      "world_center_gl": [
+        2.3271,
+        0.6112,
+        -5.429
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Cầm / di chuyển chảo chiên inox SA121"
+    },
+    {
+      "instance_id": "I-T08-01-01",
+      "inst_object": "INST_I-T08-01-01",
+      "type_id": "T08",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Nồi chiên không dầu",
+      "model": "MAF06",
+      "sku": "MAF06",
+      "dimensions": "6 L, 1.700 W. Hai nguồn bán lẻ ghi 425 × 335 × 410 và 325 × 325 × 380 mm, trật tự và sản phẩm so với bao bì chưa rõ. Không khóa kích thước",
+      "material": "Chưa xác minh vật liệu vỏ và giỏ",
+      "finish": "Đen phối sáng theo ảnh, cảm ứng",
+      "clearance_note": "Stored cleanly in open island lower bay; move to counter when active",
+      "world_center_bl": [
+        2.28,
+        5.359,
+        0.289
+      ],
+      "world_center_gl": [
+        2.28,
+        0.2895,
+        -5.3595
+      ],
+      "pivots": [
+        "PIV_T08_BASKET"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T08-01-01",
+      "interaction_hint": "Kéo giỏ nồi chiên không dầu 6L"
+    },
+    {
+      "instance_id": "I-T09-01-01",
+      "inst_object": "INST_I-T09-01-01",
+      "type_id": "T09",
+      "room": "BE",
+      "brand": "Malloca",
+      "name_vi": "Thiết bị sơ chế nguyên liệu",
+      "model": "MMPM657A",
+      "sku": "MMPM657A",
+      "dimensions": "Chưa công bố kích thước được đối chiếu",
+      "material": "Vỏ inox, lõi gốm theo hãng",
+      "finish": "Dụng cụ xay tiêu bằng tay",
+      "clearance_note": "Countertop spice zone beside T01 cooktop and T42 spice pull-out",
+      "world_center_bl": [
+        2.56,
+        7.72,
+        0.963
+      ],
+      "world_center_gl": [
+        2.56,
+        0.9625,
+        -7.72
+      ],
+      "pivots": [
+        "PIV_T09_GRINDER_HEAD"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T09-01-01",
+      "interaction_hint": "Xoay cối xay tiêu inox"
+    },
+    {
+      "instance_id": "I-T10-01-01",
+      "inst_object": "INST_I-T10-01-01",
+      "type_id": "T10",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Máy hút mùi",
+      "model": "HC-W705B",
+      "sku": "533.87.377",
+      "dimensions": "700 × 505 × 557 mm, thoát Ø150. Theo cột phải B32",
+      "material": "Thép không gỉ và kính",
+      "finish": "Áp tường, mặt kính trước tối",
+      "clearance_note": "700mm above T01 induction hob; matching brushed stainless chimney extension",
+      "world_center_bl": [
+        2.1,
+        7.745,
+        1.833
+      ],
+      "world_center_gl": [
+        2.1,
+        1.8327,
+        -7.7448
+      ],
+      "pivots": [
+        "PIV_T10_BAFFLE_L",
+        "PIV_T10_BAFFLE_R"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T10-01-01",
+      "interaction_hint": "Mở tấm lọc & bật đèn hút mùi cảm ứng"
+    },
+    {
+      "instance_id": "I-T11-01-01",
+      "inst_object": "INST_I-T11-01-01",
+      "type_id": "T11",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Máy rửa chén",
+      "model": "HDW-FI60AB",
+      "sku": "538.21.330",
+      "dimensions": "598 × 550 × 815 mm đóng, sâu 1.150 khi mở 90°. Hộc B72 600 × 600 × cao 820–870. Hình B211 và HDSD ghi sâu 580, cao 820. Dự trù sâu 600",
+      "material": "Mặt trang trí theo tủ, vật liệu khoang cần đối chiếu",
+      "finish": "Âm toàn phần, 14 bộ",
+      "clearance_note": "600mm front drop door to Y=6.75; 950mm clear to island",
+      "world_center_bl": [
+        4.35,
+        7.635,
+        0.412
+      ],
+      "world_center_gl": [
+        4.35,
+        0.4123,
+        -7.635
+      ],
+      "pivots": [
+        "PIV_T11_DOOR",
+        "PIV_T11_RACK_CUTLERY",
+        "PIV_T11_RACK_LOWER",
+        "PIV_T11_RACK_UPPER"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T11-01-01",
+      "interaction_hint": "Hạ cửa máy rửa chén âm toàn phần & kéo 2 giỏ rửa"
+    },
+    {
+      "instance_id": "I-T12-01-01",
+      "inst_object": "INST_I-T12-01-01",
+      "type_id": "T12",
+      "room": "AN",
+      "brand": "Häfele",
+      "name_vi": "Tủ bảo quản rượu",
+      "model": "HW-C62BB",
+      "sku": "533.17.001",
+      "dimensions": "590 × 563 × 455 mm, 62 L, 28 chai chuẩn 0,75 L",
+      "material": "Kính 3 lớp Low-E và hai ngăn gỗ",
+      "finish": "Kính đen âm tủ, không tay nắm",
+      "clearance_note": "600mm front door swing to Y=6.76; 380mm clear to dining table north end",
+      "world_center_bl": [
+        6.65,
+        7.631,
+        0.577
+      ],
+      "world_center_gl": [
+        6.65,
+        0.5775,
+        -7.6313
+      ],
+      "pivots": [
+        "PIV_T12_DOOR",
+        "PIV_T12_SHELF_1",
+        "PIV_T12_SHELF_2"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T12-01-01",
+      "interaction_hint": "Mở cửa kính tủ rượu Low-E & kéo kệ gỗ"
+    },
+    {
+      "instance_id": "I-T13-01-01",
+      "inst_object": "INST_I-T13-01-01",
+      "type_id": "T13",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Khóa cửa điện tử",
+      "model": "Seven-ML2503B",
+      "sku": "499.21.234",
+      "dimensions": "Mỗi mặt R64 × C283 × D26,8 mm. Cửa gỗ 30–60, đố 100, khe tối thiểu 3 mm",
+      "material": "Hợp kim nhôm và nhựa ABS",
+      "finish": "Đen, tay gạt",
+      "clearance_note": "Mounted on entry door leaf stile; clears jamb seal T18",
+      "world_center_bl": [
+        6.144,
+        -0.023,
+        1.02
+      ],
+      "world_center_gl": [
+        6.144,
+        1.0197,
+        0.0232
+      ],
+      "pivots": [
+        "PIV_T13_LATCH",
+        "PIV_T13_LEVER_IN",
+        "PIV_T13_LEVER_OUT"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T13-01-01",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T14-01-01",
+      "inst_object": "INST_I-T14-01-01",
+      "type_id": "T14",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Bản lề cửa",
+      "model": "Bản lề lá 102 × 76 × 3, 2BB",
+      "sku": "926.20.804",
+      "dimensions": "Danh nghĩa 102 × 76 × 3 mm. Hình chia lỗ theo 101,6 × 76,2. 70 kg với 3 bản",
+      "material": "SUS304",
+      "finish": "Inox mờ, hai vòng bi",
+      "clearance_note": "Entry door lower butt hinge",
+      "world_center_bl": [
+        6.945,
+        -0.01,
+        0.25
+      ],
+      "world_center_gl": [
+        6.945,
+        0.25,
+        0.01
+      ],
+      "pivots": [
+        "PIV_T14_MOVING_LEAF"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T14-01-01",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T14-01-02",
+      "inst_object": "INST_I-T14-01-02",
+      "type_id": "T14",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Bản lề cửa",
+      "model": "Bản lề lá 102 × 76 × 3, 2BB",
+      "sku": "926.20.804",
+      "dimensions": "Danh nghĩa 102 × 76 × 3 mm. Hình chia lỗ theo 101,6 × 76,2. 70 kg với 3 bản",
+      "material": "SUS304",
+      "finish": "Inox mờ, hai vòng bi",
+      "clearance_note": "Entry door middle butt hinge",
+      "world_center_bl": [
+        6.945,
+        -0.01,
+        1.1
+      ],
+      "world_center_gl": [
+        6.945,
+        1.1,
+        0.01
+      ],
+      "pivots": [
+        "PIV_T14_MOVING_LEAF.001"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T14-01-02",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T14-01-03",
+      "inst_object": "INST_I-T14-01-03",
+      "type_id": "T14",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Bản lề cửa",
+      "model": "Bản lề lá 102 × 76 × 3, 2BB",
+      "sku": "926.20.804",
+      "dimensions": "Danh nghĩa 102 × 76 × 3 mm. Hình chia lỗ theo 101,6 × 76,2. 70 kg với 3 bản",
+      "material": "SUS304",
+      "finish": "Inox mờ, hai vòng bi",
+      "clearance_note": "Entry door upper butt hinge",
+      "world_center_bl": [
+        6.945,
+        -0.01,
+        1.95
+      ],
+      "world_center_gl": [
+        6.945,
+        1.95,
+        0.01
+      ],
+      "pivots": [
+        "PIV_T14_MOVING_LEAF.002"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T14-01-03",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T15-01-01",
+      "inst_object": "INST_I-T15-01-01",
+      "type_id": "T15",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Tay co cửa tự động",
+      "model": "Door closer EN2/3/4/5 tay tiêu chuẩn",
+      "sku": "931.77.149",
+      "dimensions": "Thân dài 210 mm trên hình, cánh 750–1.250 mm, tối đa 100 kg, góc tối đa xấp xỉ 180°",
+      "material": "Vật liệu thân chưa thấy nêu",
+      "finish": "Bạc, lắp nổi, không giữ mở",
+      "clearance_note": "Top of entry door interior; no hold-open per P0",
+      "world_center_bl": [
+        6.671,
+        0.104,
+        2.144
+      ],
+      "world_center_gl": [
+        6.6707,
+        2.1435,
+        -0.1037
+      ],
+      "pivots": [
+        "PIV_T15_FOREARM",
+        "PIV_T15_MAIN_ARM"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T15-01-01",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T18-01-01",
+      "inst_object": "INST_I-T18-01-01",
+      "type_id": "T18",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Đệm cửa",
+      "model": "Internal door seal 10 mm",
+      "sku": "950.51.200",
+      "dimensions": "Cuộn 25 m, khe 4 mm, rãnh 10 mm, tiết diện cao 11,2 mm",
+      "material": "TPE",
+      "finish": "Nâu đen",
+      "clearance_note": "Perimeter compression seal strip along entry jamb",
+      "world_center_bl": [
+        6.005,
+        -0.02,
+        1.1
+      ],
+      "world_center_gl": [
+        6.005,
+        1.1,
+        0.0202
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T21-01-01",
+      "inst_object": "INST_I-T21-01-01",
+      "type_id": "T21",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Mắt thần cửa",
+      "model": "Mắt thần DIY có nắp che",
+      "sku": "489.70.435",
+      "dimensions": "Cho cửa dày 35–55 mm. Góc nhìn 200°, không phải kích thước thân",
+      "material": "Hợp kim kẽm",
+      "finish": "Niken mờ",
+      "clearance_note": "Centerline door viewer at 1.48m eye height",
+      "world_center_bl": [
+        6.475,
+        -0.023,
+        1.48
+      ],
+      "world_center_gl": [
+        6.475,
+        1.48,
+        0.023
+      ],
+      "pivots": [
+        "PIV_T21_PRIVACY_COVER"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T21-01-01",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T22-01-01",
+      "inst_object": "INST_I-T22-01-01",
+      "type_id": "T22",
+      "room": "KH",
+      "brand": "Häfele",
+      "name_vi": "Bộ điều khiển trung tâm Smart Home",
+      "model": "HSL-GW02",
+      "sku": "985.03.032",
+      "dimensions": "61 × 61 × 15 mm",
+      "material": "Mặt kính, viền kim loại",
+      "finish": "Kính đen viền đồng vintage",
+      "clearance_note": "Tabletop smart gateway on open living console",
+      "world_center_bl": [
+        4.38,
+        0.281,
+        0.846
+      ],
+      "world_center_gl": [
+        4.38,
+        0.8458,
+        -0.2807
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T23-01-01",
+      "inst_object": "INST_I-T23-01-01",
+      "type_id": "T23",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Cảm biến cửa",
+      "model": "HSL-DS02",
+      "sku": "985.03.030",
+      "dimensions": "Thân 60 × 23,3 × 13 mm, nam châm 24 × 12,7 × 13 mm",
+      "material": "ABS và nam châm neodymium",
+      "finish": "Trắng, hai phần",
+      "clearance_note": "Magnetic contact sensor at upper lock edge of entry door",
+      "world_center_bl": [
+        6.054,
+        0.021,
+        2.08
+      ],
+      "world_center_gl": [
+        6.0537,
+        2.08,
+        -0.0211
+      ],
+      "pivots": [
+        "PIV_T23_MAGNET"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T23-01-01",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T24-01-01",
+      "inst_object": "INST_I-T24-01-01",
+      "type_id": "T24",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Cảm biến chuyển động",
+      "model": "HSL-MS01",
+      "sku": "985.03.004",
+      "dimensions": "48 × 27 mm theo bảng, hình tròn, ngang 120° và dọc 100° là góc phát hiện",
+      "material": "ABS",
+      "finish": "Trắng",
+      "clearance_note": "Entry foyer motion sensor aimed toward doorway",
+      "world_center_bl": [
+        5.27,
+        0.009,
+        2.153
+      ],
+      "world_center_gl": [
+        5.27,
+        2.1535,
+        -0.009
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T25-01-01",
+      "inst_object": "INST_I-T25-01-01",
+      "type_id": "T25",
+      "room": "KH",
+      "brand": "Häfele",
+      "name_vi": "Cảm biến nhiệt độ và độ ẩm",
+      "model": "HSL-THS02",
+      "sku": "985.03.029",
+      "dimensions": "Ø61,2 × 23 mm",
+      "material": "ABS và nam châm neodymium theo F8",
+      "finish": "Trắng, hiển thị số",
+      "clearance_note": "Living room west wall away from kitchen heat",
+      "world_center_bl": [
+        0.026,
+        3.87,
+        1.45
+      ],
+      "world_center_gl": [
+        0.0265,
+        1.45,
+        -3.87
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T26-01-01",
+      "inst_object": "INST_I-T26-01-01",
+      "type_id": "T26",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Công tắc đèn thông minh",
+      "model": "HSL-LSXG01B/W",
+      "sku": "820.71.000",
+      "dimensions": "120 × 74 × 38 mm",
+      "material": "ABS",
+      "finish": "Đen, một nút. Dòng B/W",
+      "clearance_note": "Foyer smart light switch beside entry door",
+      "world_center_bl": [
+        5.63,
+        0.003,
+        1.22
+      ],
+      "world_center_gl": [
+        5.63,
+        1.22,
+        -0.0034
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T26-01-02",
+      "inst_object": "INST_I-T26-01-02",
+      "type_id": "T26",
+      "room": "KH",
+      "brand": "Häfele",
+      "name_vi": "Công tắc đèn thông minh",
+      "model": "HSL-LSXG01B/W",
+      "sku": "820.71.000",
+      "dimensions": "120 × 74 × 38 mm",
+      "material": "ABS",
+      "finish": "Đen, một nút. Dòng B/W",
+      "clearance_note": "Living room smart light switch",
+      "world_center_bl": [
+        4.82,
+        0.003,
+        1.22
+      ],
+      "world_center_gl": [
+        4.82,
+        1.22,
+        -0.0034
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T27-01-01",
+      "inst_object": "INST_I-T27-01-01",
+      "type_id": "T27",
+      "room": "KH",
+      "brand": "Häfele",
+      "name_vi": "Công tắc điều khiển rèm",
+      "model": "HSL-CS01B/W",
+      "sku": "820.71.008",
+      "dimensions": "120 × 74 × 38 mm",
+      "material": "ABS",
+      "finish": "Đen",
+      "clearance_note": "Curtain touch switch on solid west wall pier beside window",
+      "world_center_bl": [
+        0.003,
+        1.34,
+        1.22
+      ],
+      "world_center_gl": [
+        0.0034,
+        1.22,
+        -1.34
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T28-01-01",
+      "inst_object": "INST_I-T28-01-01",
+      "type_id": "T28",
+      "room": "KH",
+      "brand": "Häfele",
+      "name_vi": "Ổ cắm thông minh",
+      "model": "HSL-WSS01B/W",
+      "sku": "820.71.007",
+      "dimensions": "120 × 74 × 38 mm",
+      "material": "ABS",
+      "finish": "Trắng, âm tường",
+      "clearance_note": "Smart wall socket on solid west wall pier",
+      "world_center_bl": [
+        0.003,
+        1.12,
+        0.38
+      ],
+      "world_center_gl": [
+        0.0034,
+        0.38,
+        -1.12
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T29-01-01",
+      "inst_object": "INST_I-T29-01-01",
+      "type_id": "T29",
+      "room": "KH",
+      "brand": "Häfele",
+      "name_vi": "Bộ điều khiển hồng ngoại",
+      "model": "HSL-URC02",
+      "sku": "985.03.031",
+      "dimensions": "Ø75 × 29 mm, phạm vi đến thiết bị cuối tối đa 8 m theo F9",
+      "material": "ABS",
+      "finish": "Đen",
+      "clearance_note": "IR hub on side stand aimed toward 65-inch OLED TV",
+      "world_center_bl": [
+        4.1,
+        0.81,
+        0.565
+      ],
+      "world_center_gl": [
+        4.1,
+        0.5645,
+        -0.81
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T30-01-01",
+      "inst_object": "INST_I-T30-01-01",
+      "type_id": "T30",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Chuông hình và màn hình",
+      "model": "SVM-770HD + SVD-700HD",
+      "sku": "959.23.097 | 959.23.096",
+      "dimensions": "Màn R186 × C127 × S19 mm. Cụm ngoài 133 × 48 × 16 mm theo thứ tự in, kiểm hướng dọc",
+      "material": "Màn nhựa, khung ngoài hợp kim kẽm",
+      "finish": "Hai mặt đen, bộ dự kiến 1 + 1",
+      "clearance_note": "Indoor 7-inch videophone monitor above foyer console",
+      "world_center_bl": [
+        7.585,
+        0.038,
+        1.42
+      ],
+      "world_center_gl": [
+        7.585,
+        1.42,
+        -0.0377
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T30-02-01",
+      "inst_object": "INST_I-T30-02-01",
+      "type_id": "T30",
+      "room": "SA",
+      "brand": "Häfele",
+      "name_vi": "Chuông hình và màn hình",
+      "model": "SVM-770HD + SVD-700HD",
+      "sku": "959.23.097 | 959.23.096",
+      "dimensions": "Màn R186 × C127 × S19 mm. Cụm ngoài 133 × 48 × 16 mm theo thứ tự in, kiểm hướng dọc",
+      "material": "Màn nhựa, khung ngoài hợp kim kẽm",
+      "finish": "Hai mặt đen, bộ dự kiến 1 + 1",
+      "clearance_note": "Outdoor call bell on exterior landing wall",
+      "world_center_bl": [
+        5.75,
+        -0.195,
+        1.38
+      ],
+      "world_center_gl": [
+        5.75,
+        1.38,
+        0.1948
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T31-01-01",
+      "inst_object": "INST_I-T31-01-01",
+      "type_id": "T31",
+      "room": "KH",
+      "brand": "Häfele",
+      "name_vi": "Camera trong nhà",
+      "model": "HSL-IDC01",
+      "sku": "985.03.000",
+      "dimensions": "64 × 64 × 95,9 mm",
+      "material": "ABS",
+      "finish": "Trắng, vùng ống kính tối",
+      "clearance_note": "Indoor smart camera aimed at common living space only (privacy safe)",
+      "world_center_bl": [
+        4.64,
+        0.34,
+        0.886
+      ],
+      "world_center_gl": [
+        4.64,
+        0.8859,
+        -0.34
+      ],
+      "pivots": [
+        "PIV_T31_PAN",
+        "PIV_T31_TILT_LENS"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T31-01-01",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T33-01-01",
+      "inst_object": "INST_I-T33-01-01",
+      "type_id": "T33",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Tay nắm tủ",
+      "model": "H1325",
+      "sku": "110.34.686",
+      "dimensions": "Dài 180, kích thước ngang hình 28 mm, tâm lỗ 160, vít M4",
+      "material": "G14 không nêu nền. Bảng H1325 đối chiếu ngoài bộ ghi hợp kim kẽm, chờ xác nhận bản VN",
+      "finish": "Niken xước",
+      "clearance_note": "Handle on island T36 utensil drawer front",
+      "world_center_bl": [
+        2.86,
+        5.816,
+        0.76
+      ],
+      "world_center_gl": [
+        2.86,
+        0.76,
+        -5.816
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T33-01-02",
+      "inst_object": "INST_I-T33-01-02",
+      "type_id": "T33",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Tay nắm tủ",
+      "model": "H1325",
+      "sku": "110.34.686",
+      "dimensions": "Dài 180, kích thước ngang hình 28 mm, tâm lỗ 160, vít M4",
+      "material": "G14 không nêu nền. Bảng H1325 đối chiếu ngoài bộ ghi hợp kim kẽm, chờ xác nhận bản VN",
+      "finish": "Niken xước",
+      "clearance_note": "Handle on smoked-glass vitrine door T34",
+      "world_center_bl": [
+        5.44,
+        7.603,
+        1.72
+      ],
+      "world_center_gl": [
+        5.44,
+        1.72,
+        -7.603
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T33-01-03",
+      "inst_object": "INST_I-T33-01-03",
+      "type_id": "T33",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Tay nắm tủ",
+      "model": "H1325",
+      "sku": "110.34.686",
+      "dimensions": "Dài 180, kích thước ngang hình 28 mm, tâm lỗ 160, vít M4",
+      "material": "G14 không nêu nền. Bảng H1325 đối chiếu ngoài bộ ghi hợp kim kẽm, chờ xác nhận bản VN",
+      "finish": "Niken xước",
+      "clearance_note": "Handle on Free Space flap door T35",
+      "world_center_bl": [
+        3.15,
+        7.603,
+        1.66
+      ],
+      "world_center_gl": [
+        3.15,
+        1.66,
+        -7.603
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T34-01-01",
+      "inst_object": "INST_I-T34-01-01",
+      "type_id": "T34",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Bản lề tủ",
+      "model": "METALLA SM 110° Standard DIY",
+      "sku": "493.03.020",
+      "dimensions": "Chén Ø35 sâu 12 mm, sơ đồ khoan 48/6, góc 110°",
+      "material": "Chén và tay thép",
+      "finish": "Mạ bóng, trùm ngoài, giảm chấn tích hợp",
+      "clearance_note": "Concealed 110-deg hinge inside smoked-glass vitrine bay",
+      "world_center_bl": [
+        4.896,
+        7.682,
+        1.85
+      ],
+      "world_center_gl": [
+        4.896,
+        1.85,
+        -7.6825
+      ],
+      "pivots": [
+        "PIV_T34_CUP_DOOR"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T34-01-01",
+      "interaction_hint": "Mở cánh tủ bếp trên bản lề chén giảm chấn"
+    },
+    {
+      "instance_id": "I-T35-01-01",
+      "inst_object": "INST_I-T35-01-01",
+      "type_id": "T35",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Tay nâng cánh tủ",
+      "model": "Free Space 1.11 D",
+      "sku": "493.05.922",
+      "dimensions": "Chiều cao tủ đến 650 mm. Nhánh D cho tủ cao 400 và cánh 3,6–5,6 kg. Ví dụ cánh 18, nóc 16 thì X = 110 mm",
+      "material": "Vỏ nhựa, tay và bát thép mạ niken",
+      "finish": "Anthracite, lực D",
+      "clearance_note": "Free Space 1.11 D flap stay pair inside upper cabinet",
+      "world_center_bl": [
+        3.15,
+        7.845,
+        1.764
+      ],
+      "world_center_gl": [
+        3.15,
+        1.7643,
+        -7.8448
+      ],
+      "pivots": [
+        "PIV_T35_ARM_L",
+        "PIV_T35_ARM_R"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T35-01-01",
+      "interaction_hint": "Mở nâng tay nâng tủ trên Häfele Free Space"
+    },
+    {
+      "instance_id": "I-T36-01-01",
+      "inst_object": "INST_I-T36-01-01",
+      "type_id": "T36",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Ray trượt ngăn kéo",
+      "model": "Ray âm mở toàn phần giảm chấn có chốt",
+      "sku": "433.32.136",
+      "dimensions": "NL 550 mm, ngăn dài 540, sâu tối thiểu 555 ở G247. G248 ghi ≥ NL + 12, dự trù lọt sâu 570, tải 50 kg",
+      "material": "Kiểm bề mặt và mác thép theo bộ thực",
+      "finish": "Bản giảm chấn, có chốt",
+      "clearance_note": "550mm full-extension undermount runner inside island 600mm bay",
+      "world_center_bl": [
+        2.86,
+        5.475,
+        0.593
+      ],
+      "world_center_gl": [
+        2.86,
+        0.5925,
+        -5.475
+      ],
+      "pivots": [
+        "PIV_T36_DRAWER_STAGE",
+        "PIV_T36_MID_STAGE"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T36-01-01",
+      "interaction_hint": "Kéo ngăn kéo đảo bếp ray âm Matrix"
+    },
+    {
+      "instance_id": "I-T40-01-01",
+      "inst_object": "INST_I-T40-01-01",
+      "type_id": "T40",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Đèn nội thất",
+      "model": "Loox5 LED 3174 + driver 24 V + cảm biến 2 trong 1 + cáp",
+      "sku": "833.75.311 | 833.75.933 | 833.89.334 | 833.89.142",
+      "dimensions": "Dải 8 × 2 mm, cuộn 5 m, cắt 16,67 mm, uốn từ R30, tối đa 3 m liên tục, 9,6 W/m. Driver 138 × 50 × 16 mm 20 W. Đầu Ø12, dài 44,5, cự ly 0–75 mm. Dây mô-đun 2.000 mm.",
+      "material": "Dải nhựa COB, xác minh vỏ đầu và nhôm tản",
+      "finish": "3.000 K, IP20, 24 V. Driver đen",
+      "clearance_note": "Loox5 3000K LED strip + driver + door sensor inside smoked-glass vitrine",
+      "world_center_bl": [
+        5.18,
+        7.82,
+        1.588
+      ],
+      "world_center_gl": [
+        5.18,
+        1.5882,
+        -7.8196
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T40-02-01",
+      "inst_object": "INST_I-T40-01-01",
+      "type_id": "T40",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Đèn nội thất",
+      "model": "Loox5 LED 3174 + driver 24 V + cảm biến 2 trong 1 + cáp",
+      "sku": "833.75.311 | 833.75.933 | 833.89.334 | 833.89.142",
+      "dimensions": "Dải 8 × 2 mm, cuộn 5 m, cắt 16,67 mm, uốn từ R30, tối đa 3 m liên tục, 9,6 W/m. Driver 138 × 50 × 16 mm 20 W. Đầu Ø12, dài 44,5, cự ly 0–75 mm. Dây mô-đun 2.000 mm.",
+      "material": "Dải nhựa COB, xác minh vỏ đầu và nhôm tản",
+      "finish": "3.000 K, IP20, 24 V. Driver đen",
+      "clearance_note": "Included inside combined 4-SKU AS-T40-01 Loox5 lighting kit",
+      "world_center_bl": [
+        5.18,
+        7.82,
+        1.588
+      ],
+      "world_center_gl": [
+        5.18,
+        1.5882,
+        -7.8196
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T40-03-01",
+      "inst_object": "INST_I-T40-01-01",
+      "type_id": "T40",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Đèn nội thất",
+      "model": "Loox5 LED 3174 + driver 24 V + cảm biến 2 trong 1 + cáp",
+      "sku": "833.75.311 | 833.75.933 | 833.89.334 | 833.89.142",
+      "dimensions": "Dải 8 × 2 mm, cuộn 5 m, cắt 16,67 mm, uốn từ R30, tối đa 3 m liên tục, 9,6 W/m. Driver 138 × 50 × 16 mm 20 W. Đầu Ø12, dài 44,5, cự ly 0–75 mm. Dây mô-đun 2.000 mm.",
+      "material": "Dải nhựa COB, xác minh vỏ đầu và nhôm tản",
+      "finish": "3.000 K, IP20, 24 V. Driver đen",
+      "clearance_note": "Included inside combined 4-SKU AS-T40-01 Loox5 lighting kit",
+      "world_center_bl": [
+        5.18,
+        7.82,
+        1.588
+      ],
+      "world_center_gl": [
+        5.18,
+        1.5882,
+        -7.8196
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T40-04-01",
+      "inst_object": "INST_I-T40-01-01",
+      "type_id": "T40",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Đèn nội thất",
+      "model": "Loox5 LED 3174 + driver 24 V + cảm biến 2 trong 1 + cáp",
+      "sku": "833.75.311 | 833.75.933 | 833.89.334 | 833.89.142",
+      "dimensions": "Dải 8 × 2 mm, cuộn 5 m, cắt 16,67 mm, uốn từ R30, tối đa 3 m liên tục, 9,6 W/m. Driver 138 × 50 × 16 mm 20 W. Đầu Ø12, dài 44,5, cự ly 0–75 mm. Dây mô-đun 2.000 mm.",
+      "material": "Dải nhựa COB, xác minh vỏ đầu và nhôm tản",
+      "finish": "3.000 K, IP20, 24 V. Driver đen",
+      "clearance_note": "Included inside combined 4-SKU AS-T40-01 Loox5 lighting kit",
+      "world_center_bl": [
+        5.18,
+        7.82,
+        1.588
+      ],
+      "world_center_gl": [
+        5.18,
+        1.5882,
+        -7.8196
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T41-01-01",
+      "inst_object": "INST_I-T41-01-01",
+      "type_id": "T41",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Hệ tủ đồ khô kéo ra",
+      "model": "Kesseböhmer DISPENSA 90",
+      "sku": "546.54.631",
+      "dimensions": "Lọt lòng rộng từ 260, cao 1.900–2.200, sâu từ 500 mm, cánh 300. Sáu khay. Icon tối đa 100 kg",
+      "material": "Khung và thành khay trong, chưa rõ cấp kim loại",
+      "finish": "Ice White",
+      "clearance_note": "540mm full-extension tall pull-out pantry; matching walnut front attached",
+      "world_center_bl": [
+        0.378,
+        4.95,
+        1.28
+      ],
+      "world_center_gl": [
+        0.3783,
+        1.28,
+        -4.95
+      ],
+      "pivots": [
+        "PIV_T41_PULLOUT_FRAME"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T41-01-01",
+      "interaction_hint": "Kéo hệ tủ đồ khô cao Pantry Pull-Out"
+    },
+    {
+      "instance_id": "I-T42-01-01",
+      "inst_object": "INST_I-T42-01-01",
+      "type_id": "T42",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Rổ gia vị kéo ra",
+      "model": "OMERO MULTI",
+      "sku": "595.00.803",
+      "dimensions": "R254 × S460 × C596 mm, tủ 300, lọt sâu 490, tải 35 kg",
+      "material": "Chưa rõ vật liệu nền",
+      "finish": "Sơn nano",
+      "clearance_note": "480mm spice pull-out beside cooktop; matching walnut front attached",
+      "world_center_bl": [
+        2.67,
+        7.577,
+        0.465
+      ],
+      "world_center_gl": [
+        2.67,
+        0.465,
+        -7.5768
+      ],
+      "pivots": [
+        "PIV_T42_PULLOUT"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T42-01-01",
+      "interaction_hint": "Kéo kệ gia vị ray trượt âm tủ"
+    },
+    {
+      "instance_id": "I-T43-01-01",
+      "inst_object": "INST_I-T43-01-01",
+      "type_id": "T43",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Hệ phụ kiện tủ góc",
+      "model": "Kesseböhmer Magic Corner",
+      "sku": "546.17.005",
+      "dimensions": "Cửa 450, khoảng mở trong 395, cao trong từ 540, sâu từ 500, dải 860–970 mm theo hình. 2 + 2 khay",
+      "material": "Chưa rõ cấp kim loại và đáy",
+      "finish": "Ice White, xoay phải",
+      "clearance_note": "Right-swing corner sweep Y=6.56..7.35; interlocked with T54 (410x90mm overlap)",
+      "world_center_bl": [
+        0.741,
+        7.602,
+        0.438
+      ],
+      "world_center_gl": [
+        0.7415,
+        0.438,
+        -7.6025
+      ],
+      "pivots": [
+        "PIV_AS-T43-01_FRONT_SWIVEL",
+        "PIV_AS-T43-01_LINK_ARM_1",
+        "PIV_AS-T43-01_LINK_ARM_2",
+        "PIV_AS-T43-01_MAIN_CARRIAGE",
+        "PIV_AS-T43-01_MID_SLIDE",
+        "PIV_AS-T43-01_REAR_CARRIAGE"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T43-01-01",
+      "interaction_hint": "Kéo góc xoay liên hoàn Magic Corner"
+    },
+    {
+      "instance_id": "I-T44-01-01",
+      "inst_object": "INST_I-T44-01-01",
+      "type_id": "T44",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Giá úp chén",
+      "model": "PRESTO có khung",
+      "sku": "544.40.013",
+      "dimensions": "Kích thước ghi 764 × 276 mm, tủ 800, lọt sâu từ 300, tải 10 kg",
+      "material": "Inox SUS304",
+      "finish": "Khung inox",
+      "clearance_note": "Framed upper dish rack inside 800mm bay offset clear of T05 tall faucet",
+      "world_center_bl": [
+        4.35,
+        7.8,
+        1.787
+      ],
+      "world_center_gl": [
+        4.35,
+        1.7874,
+        -7.8
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T45-01-01",
+      "inst_object": "INST_I-T45-01-01",
+      "type_id": "T45",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Thùng rác âm tủ",
+      "model": "VIOLA pull out gắn cánh",
+      "sku": "503.48.505",
+      "dimensions": "Tủ 400, lọt rộng từ 364 và sâu từ 500 mm. Hai xô 20 L",
+      "material": "Thép và nhựa",
+      "finish": "Bản kéo gắn mặt trước, kiểm màu mẫu",
+      "clearance_note": "520mm pull-out waste bin inside island 400mm module",
+      "world_center_bl": [
+        3.68,
+        5.518,
+        0.369
+      ],
+      "world_center_gl": [
+        3.68,
+        0.3693,
+        -5.5175
+      ],
+      "pivots": [
+        "PIV_T45_PULLOUT"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T45-01-01",
+      "interaction_hint": "Kéo thùng rác âm tủ đảo bếp"
+    },
+    {
+      "instance_id": "I-T46-01-01",
+      "inst_object": "INST_I-T46-01-01",
+      "type_id": "T46",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Khay chia dụng cụ",
+      "model": "CLASSICO",
+      "sku": "556.52.246",
+      "dimensions": "Ngăn danh nghĩa 600 mm, hình khay 500–580 × 470–540 mm, cao 50,5 mm",
+      "material": "Chưa rõ vật liệu nền",
+      "finish": "Xám nhám",
+      "clearance_note": "Cutlery insert seated cleanly inside T36 island drawer",
+      "world_center_bl": [
+        2.86,
+        5.46,
+        0.665
+      ],
+      "world_center_gl": [
+        2.86,
+        0.6652,
+        -5.46
+      ],
+      "pivots": [],
+      "has_animation": false,
+      "nla_track": "",
+      "interaction_hint": "Bấm xem thông số kỹ thuật & mã SKU sản phẩm"
+    },
+    {
+      "instance_id": "I-T54-01-01",
+      "inst_object": "INST_I-T54-01-01",
+      "type_id": "T54",
+      "room": "BE",
+      "brand": "Häfele",
+      "name_vi": "Lò vi sóng đa chức năng",
+      "model": "HC-MWO231FW",
+      "sku": "538.31.273",
+      "dimensions": "458 × 428 × 336 mm theo K3 và B55. B58 ghi cao 36,6 cm, chưa chốt. 23 L, bình ngoài tháo rời 700 ml",
+      "material": "Khoang thép không gỉ, mặt kính",
+      "finish": "Vỏ trắng, kính đen, độc lập, đáy phẳng",
+      "clearance_note": "Open counter back 212mm from wall, >200mm top and >50mm side ventilation; interlocked with T43",
+      "world_center_bl": [
+        0.432,
+        6.42,
+        1.019
+      ],
+      "world_center_gl": [
+        0.432,
+        1.019,
+        -6.42
+      ],
+      "pivots": [
+        "PIV_T54_DOOR",
+        "PIV_T54_TRAY",
+        "PIV_T54_WATER_TANK"
+      ],
+      "has_animation": true,
+      "nla_track": "NLA_I-T54-01-01",
+      "interaction_hint": "Mở cửa lò nướng đối lưu để bàn & kéo khay"
+    }
+  ],
+  "grabbables": [
+    {
+      "prop_id": "DL-SA-01",
+      "object_name": "PROP_P50_SA_LOAFER_L",
+      "name_vi": "Leather loafer left",
+      "room": "SA",
+      "default_pos_bl": [
+        7.18,
+        0.56,
+        0.0
+      ],
+      "default_pos_gl": [
+        7.18,
+        0.0,
+        -0.56
+      ],
+      "dimensions_m": [
+        0.255,
+        0.092,
+        0.072
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM"
+      ]
+    },
+    {
+      "prop_id": "DL-SA-02",
+      "object_name": "PROP_P50_SA_LOAFER_R",
+      "name_vi": "Leather loafer right",
+      "room": "SA",
+      "default_pos_bl": [
+        7.3,
+        0.54,
+        0.0
+      ],
+      "default_pos_gl": [
+        7.3,
+        0.0,
+        -0.54
+      ],
+      "dimensions_m": [
+        0.255,
+        0.092,
+        0.072
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM"
+      ]
+    },
+    {
+      "prop_id": "DL-SA-03",
+      "object_name": "PROP_P50_SA_SLIPPER_L",
+      "name_vi": "Linen indoor slipper left",
+      "room": "SA",
+      "default_pos_bl": [
+        7.52,
+        0.58,
+        0.0
+      ],
+      "default_pos_gl": [
+        7.52,
+        0.0,
+        -0.58
+      ],
+      "dimensions_m": [
+        0.245,
+        0.094,
+        0.048
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM"
+      ]
+    },
+    {
+      "prop_id": "DL-SA-04",
+      "object_name": "PROP_P50_SA_SLIPPER_R",
+      "name_vi": "Linen indoor slipper right",
+      "room": "SA",
+      "default_pos_bl": [
+        7.65,
+        0.6,
+        0.0
+      ],
+      "default_pos_gl": [
+        7.65,
+        0.0,
+        -0.6
+      ],
+      "dimensions_m": [
+        0.245,
+        0.094,
+        0.048
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM"
+      ]
+    },
+    {
+      "prop_id": "DL-SA-05",
+      "object_name": "PROP_P50_SA_HANDBAG",
+      "name_vi": "Túi xách da sảnh vào",
+      "room": "SA",
+      "default_pos_bl": [
+        7.54,
+        0.22,
+        0.896
+      ],
+      "default_pos_gl": [
+        7.54,
+        0.896,
+        -0.22
+      ],
+      "dimensions_m": [
+        0.3,
+        0.13,
+        0.31
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-SA-06",
+      "object_name": "PROP_P50_SA_CAR_FOB",
+      "name_vi": "Chìa khóa thông minh",
+      "room": "SA",
+      "default_pos_bl": [
+        7.33,
+        0.23,
+        0.916
+      ],
+      "default_pos_gl": [
+        7.33,
+        0.916,
+        -0.23
+      ],
+      "dimensions_m": [
+        0.036,
+        0.068,
+        0.014
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM"
+      ]
+    },
+    {
+      "prop_id": "DL-SA-07",
+      "object_name": "PROP_P50_SA_UMBRELLA",
+      "name_vi": "Compact folded umbrella beside shoe cabinet",
+      "room": "SA",
+      "default_pos_bl": [
+        8.02,
+        0.18,
+        0.0
+      ],
+      "default_pos_gl": [
+        8.02,
+        0.0,
+        -0.18
+      ],
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.34
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-01",
+      "object_name": "PROP_P50_BE_TOMATO_01",
+      "name_vi": "Cà chua chín nhánh 1",
+      "room": "BE",
+      "default_pos_bl": [
+        2.49,
+        5.33,
+        0.896
+      ],
+      "default_pos_gl": [
+        2.49,
+        0.896,
+        -5.33
+      ],
+      "dimensions_m": [
+        0.068,
+        0.068,
+        0.056
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-02",
+      "object_name": "PROP_P50_BE_TOMATO_02",
+      "name_vi": "Cà chua chín nhánh 2",
+      "room": "BE",
+      "default_pos_bl": [
+        2.56,
+        5.38,
+        0.898
+      ],
+      "default_pos_gl": [
+        2.56,
+        0.898,
+        -5.38
+      ],
+      "dimensions_m": [
+        0.064,
+        0.064,
+        0.054
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-03",
+      "object_name": "PROP_P50_BE_LEMON_01",
+      "name_vi": "Chanh vàng tươi",
+      "room": "BE",
+      "default_pos_bl": [
+        2.48,
+        5.4,
+        0.898
+      ],
+      "default_pos_gl": [
+        2.48,
+        0.898,
+        -5.4
+      ],
+      "dimensions_m": [
+        0.072,
+        0.052,
+        0.05
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-04",
+      "object_name": "PROP_P50_BE_APPLE_RED",
+      "name_vi": "Táo đỏ tươi",
+      "room": "BE",
+      "default_pos_bl": [
+        2.55,
+        5.31,
+        0.902
+      ],
+      "default_pos_gl": [
+        2.55,
+        0.902,
+        -5.31
+      ],
+      "dimensions_m": [
+        0.076,
+        0.076,
+        0.072
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-05",
+      "object_name": "PROP_P50_BE_APPLE_GRN",
+      "name_vi": "Táo xanh tươi",
+      "room": "BE",
+      "default_pos_bl": [
+        2.52,
+        5.35,
+        0.935
+      ],
+      "default_pos_gl": [
+        2.52,
+        0.935,
+        -5.35
+      ],
+      "dimensions_m": [
+        0.072,
+        0.072,
+        0.07
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-06",
+      "object_name": "PROP_P50_BE_COFFEE_MUG",
+      "name_vi": "Cốc cà phê gốm sáng",
+      "room": "BE",
+      "default_pos_bl": [
+        2.22,
+        5.56,
+        0.852
+      ],
+      "default_pos_gl": [
+        2.22,
+        0.852,
+        -5.56
+      ],
+      "dimensions_m": [
+        0.084,
+        0.084,
+        0.092
+      ],
+      "tags": [
+        "GRABBABLE",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-07",
+      "object_name": "PROP_P50_BE_WATER_GLASS",
+      "name_vi": "Ly nước pha lê đảo bếp",
+      "room": "BE",
+      "default_pos_bl": [
+        2.36,
+        5.6,
+        0.852
+      ],
+      "default_pos_gl": [
+        2.36,
+        0.852,
+        -5.6
+      ],
+      "dimensions_m": [
+        0.078,
+        0.078,
+        0.099
+      ],
+      "tags": [
+        "GRABBABLE",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-09",
+      "object_name": "PROP_P50_BE_WOOD_SPATULA",
+      "name_vi": "Xẻng gỗ óc chó",
+      "room": "BE",
+      "default_pos_bl": [
+        1.34,
+        7.77,
+        0.87
+      ],
+      "default_pos_gl": [
+        1.34,
+        0.87,
+        -7.77
+      ],
+      "dimensions_m": [
+        0.054,
+        0.012,
+        0.275
+      ],
+      "tags": [
+        "GRABBABLE",
+        "COOKWARE"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-10",
+      "object_name": "PROP_P50_BE_WOOD_SPOON",
+      "name_vi": "Muỗng gỗ tre",
+      "room": "BE",
+      "default_pos_bl": [
+        1.38,
+        7.79,
+        0.87
+      ],
+      "default_pos_gl": [
+        1.38,
+        0.87,
+        -7.79
+      ],
+      "dimensions_m": [
+        0.048,
+        0.014,
+        0.265
+      ],
+      "tags": [
+        "GRABBABLE",
+        "COOKWARE"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-11",
+      "object_name": "PROP_P50_BE_OLIVE_OIL",
+      "name_vi": "Chai dầu ô-liu thủy tinh",
+      "room": "BE",
+      "default_pos_bl": [
+        1.46,
+        7.8,
+        0.85
+      ],
+      "default_pos_gl": [
+        1.46,
+        0.85,
+        -7.8
+      ],
+      "dimensions_m": [
+        0.068,
+        0.068,
+        0.238
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-12",
+      "object_name": "PROP_P50_BE_SALT_RAMEKIN",
+      "name_vi": "Hũ muối biển gốm",
+      "room": "BE",
+      "default_pos_bl": [
+        1.74,
+        7.8,
+        0.85
+      ],
+      "default_pos_gl": [
+        1.74,
+        0.85,
+        -7.8
+      ],
+      "dimensions_m": [
+        0.072,
+        0.072,
+        0.048
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-13",
+      "object_name": "PROP_P50_BE_FRIDGE_MILK",
+      "name_vi": "Hộp sữa tươi tủ lạnh",
+      "room": "BE",
+      "default_pos_bl": [
+        0.38,
+        4.42,
+        0.92
+      ],
+      "default_pos_gl": [
+        0.38,
+        0.92,
+        -4.42
+      ],
+      "dimensions_m": [
+        0.072,
+        0.072,
+        0.22
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-14",
+      "object_name": "PROP_P50_BE_FRIDGE_CARAFE",
+      "name_vi": "Bình nước thủy tinh tủ lạnh",
+      "room": "BE",
+      "default_pos_bl": [
+        0.38,
+        4.58,
+        0.92
+      ],
+      "default_pos_gl": [
+        0.38,
+        0.92,
+        -4.58
+      ],
+      "dimensions_m": [
+        0.088,
+        0.088,
+        0.23
+      ],
+      "tags": [
+        "GRABBABLE",
+        "FOOD",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-BE-15",
+      "object_name": "PROP_P50_BE_FRIDGE_CRISPER",
+      "name_vi": "Vegetable crisper tray inside MF246EBI fridge",
+      "room": "BE",
+      "default_pos_bl": [
+        0.38,
+        4.5,
+        0.56
+      ],
+      "default_pos_gl": [
+        0.38,
+        0.56,
+        -4.5
+      ],
+      "dimensions_m": [
+        0.28,
+        0.36,
+        0.12
+      ],
+      "tags": [
+        "CONTAINER",
+        "FOOD"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-N01",
+      "object_name": "PROP_P50_AN_NAPKIN_01",
+      "name_vi": "Folded linen dining napkin 01",
+      "room": "AN",
+      "default_pos_bl": [
+        6.065,
+        5.2,
+        0.746
+      ],
+      "default_pos_gl": [
+        6.065,
+        0.746,
+        -5.2
+      ],
+      "dimensions_m": [
+        0.088,
+        0.175,
+        0.012
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-G01",
+      "object_name": "PROP_P50_AN_GLASS_01",
+      "name_vi": "Ly pha lê bàn ăn 1",
+      "room": "AN",
+      "default_pos_bl": [
+        6.365,
+        5.345,
+        0.746
+      ],
+      "default_pos_gl": [
+        6.365,
+        0.746,
+        -5.345
+      ],
+      "dimensions_m": [
+        0.078,
+        0.078,
+        0.099
+      ],
+      "tags": [
+        "GRABBABLE",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-C01",
+      "object_name": "PROP_P50_AN_CHOPSTICKS_01",
+      "name_vi": "Walnut chopstick pair at dining seat 01",
+      "room": "AN",
+      "default_pos_bl": [
+        6.065,
+        5.2,
+        0.759
+      ],
+      "default_pos_gl": [
+        6.065,
+        0.759,
+        -5.2
+      ],
+      "dimensions_m": [
+        0.014,
+        0.235,
+        0.007
+      ],
+      "tags": [
+        "GRABBABLE",
+        "COOKWARE"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-N02",
+      "object_name": "PROP_P50_AN_NAPKIN_02",
+      "name_vi": "Folded linen dining napkin 02",
+      "room": "AN",
+      "default_pos_bl": [
+        6.065,
+        5.86,
+        0.746
+      ],
+      "default_pos_gl": [
+        6.065,
+        0.746,
+        -5.86
+      ],
+      "dimensions_m": [
+        0.088,
+        0.175,
+        0.012
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-G02",
+      "object_name": "PROP_P50_AN_GLASS_02",
+      "name_vi": "Ly pha lê bàn ăn 2",
+      "room": "AN",
+      "default_pos_bl": [
+        6.365,
+        5.715,
+        0.746
+      ],
+      "default_pos_gl": [
+        6.365,
+        0.746,
+        -5.715
+      ],
+      "dimensions_m": [
+        0.078,
+        0.078,
+        0.099
+      ],
+      "tags": [
+        "GRABBABLE",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-C02",
+      "object_name": "PROP_P50_AN_CHOPSTICKS_02",
+      "name_vi": "Walnut chopstick pair at dining seat 02",
+      "room": "AN",
+      "default_pos_bl": [
+        6.065,
+        5.86,
+        0.759
+      ],
+      "default_pos_gl": [
+        6.065,
+        0.759,
+        -5.86
+      ],
+      "dimensions_m": [
+        0.014,
+        0.235,
+        0.007
+      ],
+      "tags": [
+        "GRABBABLE",
+        "COOKWARE"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-N03",
+      "object_name": "PROP_P50_AN_NAPKIN_03",
+      "name_vi": "Folded linen dining napkin 03",
+      "room": "AN",
+      "default_pos_bl": [
+        6.935,
+        5.2,
+        0.746
+      ],
+      "default_pos_gl": [
+        6.935,
+        0.746,
+        -5.2
+      ],
+      "dimensions_m": [
+        0.088,
+        0.175,
+        0.012
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-G03",
+      "object_name": "PROP_P50_AN_GLASS_03",
+      "name_vi": "Ly pha lê bàn ăn 3",
+      "room": "AN",
+      "default_pos_bl": [
+        6.635,
+        5.345,
+        0.746
+      ],
+      "default_pos_gl": [
+        6.635,
+        0.746,
+        -5.345
+      ],
+      "dimensions_m": [
+        0.078,
+        0.078,
+        0.099
+      ],
+      "tags": [
+        "GRABBABLE",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-C03",
+      "object_name": "PROP_P50_AN_CHOPSTICKS_03",
+      "name_vi": "Walnut chopstick pair at dining seat 03",
+      "room": "AN",
+      "default_pos_bl": [
+        6.935,
+        5.2,
+        0.759
+      ],
+      "default_pos_gl": [
+        6.935,
+        0.759,
+        -5.2
+      ],
+      "dimensions_m": [
+        0.014,
+        0.235,
+        0.007
+      ],
+      "tags": [
+        "GRABBABLE",
+        "COOKWARE"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-N04",
+      "object_name": "PROP_P50_AN_NAPKIN_04",
+      "name_vi": "Folded linen dining napkin 04",
+      "room": "AN",
+      "default_pos_bl": [
+        6.935,
+        5.86,
+        0.746
+      ],
+      "default_pos_gl": [
+        6.935,
+        0.746,
+        -5.86
+      ],
+      "dimensions_m": [
+        0.088,
+        0.175,
+        0.012
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-G04",
+      "object_name": "PROP_P50_AN_GLASS_04",
+      "name_vi": "Ly pha lê bàn ăn 4",
+      "room": "AN",
+      "default_pos_bl": [
+        6.635,
+        5.715,
+        0.746
+      ],
+      "default_pos_gl": [
+        6.635,
+        0.746,
+        -5.715
+      ],
+      "dimensions_m": [
+        0.078,
+        0.078,
+        0.099
+      ],
+      "tags": [
+        "GRABBABLE",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-C04",
+      "object_name": "PROP_P50_AN_CHOPSTICKS_04",
+      "name_vi": "Walnut chopstick pair at dining seat 04",
+      "room": "AN",
+      "default_pos_bl": [
+        6.935,
+        5.86,
+        0.759
+      ],
+      "default_pos_gl": [
+        6.935,
+        0.759,
+        -5.86
+      ],
+      "dimensions_m": [
+        0.014,
+        0.235,
+        0.007
+      ],
+      "tags": [
+        "GRABBABLE",
+        "COOKWARE"
+      ]
+    },
+    {
+      "prop_id": "DL-AN-09",
+      "object_name": "PROP_P50_AN_PITCHER",
+      "name_vi": "Bình nước bàn ăn",
+      "room": "AN",
+      "default_pos_bl": [
+        6.5,
+        4.96,
+        0.751
+      ],
+      "default_pos_gl": [
+        6.5,
+        0.751,
+        -4.96
+      ],
+      "dimensions_m": [
+        0.128,
+        0.128,
+        0.215
+      ],
+      "tags": [
+        "GRABBABLE",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-KH-01",
+      "object_name": "PROP_P50_KH_TV_REMOTE",
+      "name_vi": "Matte-black OLED TV remote on coffee table",
+      "room": "KH",
+      "default_pos_bl": [
+        2.86,
+        1.66,
+        0.386
+      ],
+      "default_pos_gl": [
+        2.86,
+        0.386,
+        -1.66
+      ],
+      "dimensions_m": [
+        0.042,
+        0.175,
+        0.015
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM"
+      ]
+    },
+    {
+      "prop_id": "DL-KH-02",
+      "object_name": "PROP_P50_KH_SMARTPHONE",
+      "name_vi": "Modern smartphone on living coffee table (neutral screen)",
+      "room": "KH",
+      "default_pos_bl": [
+        2.16,
+        1.56,
+        0.386
+      ],
+      "default_pos_gl": [
+        2.16,
+        0.386,
+        -1.56
+      ],
+      "dimensions_m": [
+        0.074,
+        0.152,
+        0.008
+      ],
+      "tags": [
+        "GRABBABLE",
+        "PERSONAL_ITEM"
+      ]
+    },
+    {
+      "prop_id": "DL-KH-03",
+      "object_name": "PROP_P50_KH_WATER_GLASS",
+      "name_vi": "Crystal water glass on coffee table",
+      "room": "KH",
+      "default_pos_bl": [
+        2.58,
+        1.94,
+        0.386
+      ],
+      "default_pos_gl": [
+        2.58,
+        0.386,
+        -1.94
+      ],
+      "dimensions_m": [
+        0.078,
+        0.078,
+        0.099
+      ],
+      "tags": [
+        "GRABBABLE",
+        "CONTAINER"
+      ]
+    },
+    {
+      "prop_id": "DL-KH-04",
+      "object_name": "PROP_P50_KH_MAGAZINE",
+      "name_vi": "Tạp chí kiến trúc nội thất",
+      "room": "KH",
+      "default_pos_bl": [
+        1.92,
+        0.2,
+        0.504
+      ],
+      "default_pos_gl": [
+        1.92,
+        0.504,
+        -0.2
+      ],
+      "dimensions_m": [
+        0.22,
+        0.29,
+        0.012
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "EX-PROP_KH_BOOK_01",
+      "object_name": "PROP_KH_BOOK_01",
+      "name_vi": "Sách kiến trúc bàn trà",
+      "room": "KH",
+      "default_pos_bl": [
+        2.18,
+        1.79,
+        0.4
+      ],
+      "default_pos_gl": [
+        2.18,
+        0.4,
+        -1.79
+      ],
+      "dimensions_m": [
+        0.32,
+        0.26,
+        0.028
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "EX-PROP_AN_WINE_G1",
+      "object_name": "PROP_AN_WINE_G1",
+      "name_vi": "Ly rượu vang pha lê 1",
+      "room": "AN",
+      "default_pos_bl": [
+        6.98,
+        7.62,
+        0.9
+      ],
+      "default_pos_gl": [
+        6.98,
+        0.9,
+        -7.62
+      ],
+      "dimensions_m": [
+        0.083,
+        0.083,
+        0.215
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "EX-PROP_AN_WINE_G2",
+      "object_name": "PROP_AN_WINE_G2",
+      "name_vi": "Ly rượu vang pha lê 2",
+      "room": "AN",
+      "default_pos_bl": [
+        7.08,
+        7.72,
+        0.9
+      ],
+      "default_pos_gl": [
+        7.08,
+        0.9,
+        -7.72
+      ],
+      "dimensions_m": [
+        0.083,
+        0.083,
+        0.215
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "EX-PROP_AN_DECANTER",
+      "object_name": "PROP_AN_DECANTER",
+      "name_vi": "Bình chiết rượu pha lê",
+      "room": "AN",
+      "default_pos_bl": [
+        6.28,
+        7.66,
+        0.9
+      ],
+      "default_pos_gl": [
+        6.28,
+        0.9,
+        -7.66
+      ],
+      "dimensions_m": [
+        0.176,
+        0.176,
+        0.266
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "EX-PROP_BE_GLASS_0",
+      "object_name": "PROP_BE_GLASS_0",
+      "name_vi": "Ly pha lê đảo bếp 1",
+      "room": "BE",
+      "default_pos_bl": [
+        3.64,
+        5.06,
+        0.852
+      ],
+      "default_pos_gl": [
+        3.64,
+        0.852,
+        -5.06
+      ],
+      "dimensions_m": [
+        0.083,
+        0.083,
+        0.215
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    },
+    {
+      "prop_id": "EX-PROP_BE_GLASS_1",
+      "object_name": "PROP_BE_GLASS_1",
+      "name_vi": "Ly pha lê đảo bếp 2",
+      "room": "BE",
+      "default_pos_bl": [
+        3.78,
+        5.08,
+        0.852
+      ],
+      "default_pos_gl": [
+        3.78,
+        0.852,
+        -5.08
+      ],
+      "dimensions_m": [
+        0.083,
+        0.083,
+        0.215
+      ],
+      "tags": [
+        "GRABBABLE",
+        "DECORATION"
+      ]
+    }
+  ],
+  "dynamic_collider_specs_gl": {
+    "INST_I-T02-01-01": {
+      "minX": 0.62,
+      "maxX": 1.08,
+      "minZ": -5.72,
+      "maxZ": -5.08
+    },
+    "INST_I-T03-01-01": {
+      "minX": 0.6,
+      "maxX": 1.18,
+      "minZ": -4.86,
+      "maxZ": -4.18
+    },
+    "INST_I-T41-01-01": {
+      "minX": 0.6,
+      "maxX": 1.12,
+      "minZ": -5.12,
+      "maxZ": -4.78
+    },
+    "INST_I-T11-01-01": {
+      "minX": 4.02,
+      "maxX": 4.68,
+      "minZ": -7.38,
+      "maxZ": -6.72
+    },
+    "INST_I-T36-01-01": {
+      "minX": 2.56,
+      "maxX": 3.16,
+      "minZ": -6.3,
+      "maxZ": -5.74
+    },
+    "INST_I-T42-01-01": {
+      "minX": 2.5,
+      "maxX": 2.84,
+      "minZ": -7.35,
+      "maxZ": -6.9
+    },
+    "INST_I-T12-01-01": {
+      "minX": 6.35,
+      "maxX": 7.04,
+      "minZ": -7.36,
+      "maxZ": -6.78
+    }
+  }
+}

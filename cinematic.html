@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>APQ Living Home — Trải Nghiệm Điện Ảnh Tương Tác</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f3b31'/%3E%3Crect x='11' y='11' width='10' height='10' rx='2' transform='rotate(45 16 16)' fill='%23c5a162'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles/app.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.min.js",
+      "three/addons/": "./vendor/three/",
+      "three/webgpu": "./vendor/three/three.webgpu.min.js",
+      "three/tsl": "./vendor/three/three.tsl.min.js"
+    }
+  }
+  </script>
+</head>
+<body data-default-mode="cinematic" data-active-mode="cinematic">
+  <div id="realtimeRoot" class="stageRoot hidden">
+    <div id="rtViewport" class="viewport" aria-label="Không gian căn hộ 3D tương tác APQ Living Home"></div>
+    <div id="reticle" class="reticle" aria-hidden="true"></div>
+    <div id="hoverTip" class="hoverTip hidden" role="status"></div>
+    <div id="mobileJoystick" class="mobileJoystick" aria-label="Cần điều khiển di chuyển">
+      <div class="joyBase">
+        <div id="joyKnob" class="joyKnob"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cinematicRoot" class="stageRoot">
+    <div id="cinViewport" class="cinViewport" aria-label="Không gian căn hộ điện ảnh tương tác APQ Living Home">
+      <div id="cinStage" class="cinStage">
+        <img id="cinStill" class="cinStill" alt="Không gian căn hộ APQ Living Home">
+        <video id="cinVideo" class="cinVideo" muted playsinline preload="auto"></video>
+        <div id="cinHotspots" class="cinHotspots"></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="chooserOverlay" class="chooserOverlay hidden" aria-label="Chọn trải nghiệm căn hộ">
+    <div class="chooserShell">
+      <div class="chooserHead">
+        <div class="brandLockup"><span class="brandMarkSq"></span><span>APQ LIVING HOME</span></div>
+        <h1>Chọn cách khám phá căn hộ mẫu</h1>
+        <p class="chooserLead">Cùng một không gian Bếp & Phòng Khách chuẩn thiết bị Malloca và Häfele.</p>
+      </div>
+      <div class="chooserOptions">
+        <button id="btnChooseRealtime" type="button" class="choiceTile featured"><div><h2>Khám phá 3D</h2><p class="choiceDesc">Tự do đi lại và tương tác.</p></div><span class="choiceCta">Vào không gian 3D</span></button>
+        <button id="btnChooseCinematic" type="button" class="choiceTile"><div><h2>Trải nghiệm điện ảnh</h2><p class="choiceDesc">Hình ảnh chân thực và tương tác điểm chạm.</p></div><span class="choiceCta">Mở chế độ điện ảnh</span></button>
+      </div>
+    </div>
+  </section>
+
+  <div id="loader" class="loader done" role="status" aria-live="polite">
+    <div class="loaderCard">
+      <div class="brandLockup" style="color: #c5a162;"><span class="brandMarkSq"></span><span>APQ LIVING HOME</span></div>
+      <h2>Đang mở không gian 3D</h2>
+      <p id="loaderStatus" class="loaderStatus">Đang chuẩn bị kiến trúc và ánh sáng...</p>
+      <div class="loaderTrack"><div id="loaderBar" class="loaderBar"></div></div>
+      <div class="loaderMeta"><span id="loaderPct">0%</span><span>Không gian Bếp & Phòng Khách</span></div>
+      <button id="btnLoaderSwitchCin" type="button" class="loaderAltBtn">Hoặc mở nhanh Trải nghiệm Điện ảnh</button>
+    </div>
+  </div>
+
+  <div id="webglFallback" class="fallbackOverlay hidden" role="alertdialog" aria-modal="true" aria-label="Thông báo tương thích đồ họa 3D">
+    <div class="fallbackCard">
+      <h2>Thiết bị chưa hỗ trợ mở 3D trực tiếp</h2>
+      <p id="fallbackMsg">Trình duyệt hiện tại chưa kích hoạt được ngữ cảnh đồ họa 3D. Bạn có thể chuyển ngay sang Trải nghiệm Điện ảnh.</p>
+      <div class="fallbackActions">
+        <button id="btnFallbackCinematic" type="button" class="primaryBtn full">Chuyển sang Trải nghiệm Điện ảnh</button>
+        <button id="btnFallbackRetry" type="button" class="softBtn full">Thử khởi tạo lại không gian 3D</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hudTop" id="hudTop">
+    <div class="hudLeft">
+      <div class="brandPill">
+        <span class="brandMarkSq"></span>
+        <div class="brandText">
+          <strong>APQ Living Home</strong>
+          <span id="zoneLabel">Toàn cảnh Khách – Bếp</span>
+        </div>
+      </div>
+      <div class="modeSwitcher" role="group" aria-label="Chuyển chế độ trải nghiệm">
+        <button id="modeSwitchRealtime" type="button" class="modeBtn">Khám phá 3D</button>
+        <button id="modeSwitchCinematic" type="button" class="modeBtn active">Điện ảnh</button>
+      </div>
+    </div>
+    <div class="hudRight">
+      <button id="btnCinBack" class="pillBtn compact" type="button" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg><span>Quay lại</span></button>
+      <button id="btnDayNight" class="pillBtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg><span id="dayNightLabel">Ban ngày</span></button>
+      <div class="popWrap">
+        <button id="btnLightsPop" class="pillBtn" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg><span>Đèn</span></button>
+        <div id="lightsPanel" class="popPanel hidden">
+          <div class="popTitle">Chiếu sáng nội thất</div>
+          <label class="switchRow"><span>Tất cả đèn nội thất</span><input id="swLightAll" type="checkbox" checked></label>
+          <label class="switchRow rtOnlyLight hidden"><span>Đèn LED tủ bếp</span><input id="swLightKitchen" type="checkbox" checked></label>
+          <label class="switchRow rtOnlyLight hidden"><span>Đèn thả đảo & bàn ăn</span><input id="swLightPendants" type="checkbox" checked></label>
+          <label class="switchRow rtOnlyLight hidden"><span>Đèn phòng khách & đèn bàn</span><input id="swLightLiving" type="checkbox" checked></label>
+          <div class="popDivider rtOnlyLight hidden"></div>
+          <label class="switchRow rtOnlyLight hidden"><span>Mở nhẹ rèm cửa sổ</span><input id="swCurtainOpen" type="checkbox" checked></label>
+        </div>
+      </div>
+      <div class="popWrap hidden">
+        <button id="btnQualityPop" class="pillBtn" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg><span id="qualityLabel">Tự động</span></button>
+        <div id="qualityPanel" class="popPanel hidden">
+          <div class="popTitle">Mức hiển thị</div>
+          <div class="segGroup" id="qualitySegs">
+            <button type="button" data-q="auto" class="segBtn active">Tự động</button>
+            <button type="button" data-q="high" class="segBtn">Cao</button>
+            <button type="button" data-q="medium" class="segBtn">Vừa</button>
+            <button type="button" data-q="low" class="segBtn">Thấp</button>
+          </div>
+        </div>
+      </div>
+      <button id="btnHelpToggle" class="iconBtn" type="button" aria-label="Hướng dẫn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.8-2.5 2-2.5 4M12 17.5h.01"/></svg></button>
+    </div>
+  </header>
+
+  <aside id="qaHud" class="qaHud hidden">
+    <div><span>FPS</span><strong id="qFps">--</strong></div>
+    <div><span>P95</span><strong id="qP95">--</strong></div>
+    <div><span>Calls</span><strong id="qCalls">--</strong></div>
+    <div><span>Mem</span><strong id="qMem">--</strong></div>
+    <div><span>Mode</span><strong id="qBackend">--</strong></div>
+    <div><span>Clip</span><strong id="qCinLat">--</strong></div>
+  </aside>
+
+  <div id="toastEl" class="toastEl hidden" role="status"></div>
+
+  <div id="carryBar" class="carryBar hidden">
+    <div class="carryInfo">
+      <span class="carryTag">Đang cầm trên tay</span>
+      <strong id="carryName">Đồ sinh hoạt</strong>
+      <span class="carryHint">Hướng vào mặt đá, bàn ăn hoặc bàn trà còn trống rồi chạm Đặt xuống</span>
+    </div>
+    <div class="carryActions">
+      <button id="btnPlaceProp" class="primaryBtn" type="button">Đặt xuống</button>
+      <button id="btnReturnProp" class="ghostBtn" type="button">Trả chỗ cũ</button>
+    </div>
+  </div>
+
+  <aside id="skuDrawer" class="skuDrawer hidden">
+    <div class="skuHead">
+      <div><span id="skuBrand" class="skuBrand">MALLOCA</span><h2 id="skuName">Tên thiết bị</h2></div>
+      <button id="btnCloseSku" class="iconBtn small" type="button" aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="skuCodeRow"><span class="skuLabel">Mã sản phẩm</span><code id="skuCode">--</code></div>
+    <div class="skuSpecs">
+      <div class="specRow"><span>Model</span><strong id="skuModel">--</strong></div>
+      <div class="specRow"><span>Kích thước</span><strong id="skuDim">--</strong></div>
+      <div class="specRow"><span>Vật liệu</span><strong id="skuMat">--</strong></div>
+      <div class="specRow"><span>Hoàn thiện</span><strong id="skuFinish">--</strong></div>
+    </div>
+    <p id="skuHint" class="skuHint"></p>
+    <div class="skuActions">
+      <button id="btnSkuInteract" class="primaryBtn full" type="button">Mở / Đóng thiết bị</button>
+      <button id="btnSkuFocus" class="softBtn full" type="button">Đưa góc nhìn tới thiết bị</button>
+    </div>
+  </aside>
+
+  <nav class="hudBottom" id="hudBottom">
+    <div class="camBar" id="camBar"></div>
+    <div class="quickTools">
+      <button id="btnInteractOpenAll" class="pillBtn compact hidden" type="button">Mở thử thiết bị</button>
+      <button id="btnResetProps" class="pillBtn compact hidden" type="button">Đặt lại đồ</button>
+    </div>
+  </nav>
+
+  <div id="helpModal" class="helpModal hidden" role="dialog" aria-modal="true">
+    <div class="helpCard">
+      <div class="skuHead">
+        <h2>Hướng dẫn khám phá căn hộ</h2>
+        <button id="btnCloseHelp" class="iconBtn small" type="button" aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="helpGrid">
+        <div><h3>Chế độ Khám phá 3D</h3><ul><li><strong>PC:</strong> W A S D di chuyển, kéo chuột xoay góc nhìn, bấm thiết bị hoặc đồ vật để tương tác.</li><li><strong>Điện thoại:</strong> Joystick bên trái di chuyển, vuốt màn hình xoay nhìn, chạm thiết bị.</li></ul></div>
+        <div><h3>Chế độ Điện ảnh</h3><ul><li><strong>Chạm điểm điều hướng</strong> để di chuyển mượt tới đảo bếp, phòng khách, lò nướng, tủ lạnh, máy rửa chén.</li><li><strong>Bật/tắt đèn & Ngày/Đêm</strong> trực tiếp trên thanh trên.</li></ul></div>
+      </div>
+      <button id="btnStartExplore" class="primaryBtn full" type="button">Tiếp tục khám phá</button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

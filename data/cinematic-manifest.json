@@ -1,0 +1,875 @@
+{
+  "schema": "apq-p52-cinematic-manifest-1.0",
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "chosen_spp": 48,
+  "benchmark": {
+    "chosen_spp": 48,
+    "mae_32_vs_64": 1.446,
+    "mae_48_vs_64": 1.326,
+    "runs": {
+      "32": {
+        "spp": 32,
+        "frames": 16,
+        "total_seconds": 217.74,
+        "sec_per_frame": 13.609,
+        "mean_adj_luma_diff": 16.778,
+        "device": "OPTIX / Tesla T4"
+      },
+      "48": {
+        "spp": 48,
+        "frames": 16,
+        "total_seconds": 316.83,
+        "sec_per_frame": 19.802,
+        "mean_adj_luma_diff": 16.768,
+        "device": "OPTIX / Tesla T4"
+      },
+      "64": {
+        "spp": 64,
+        "frames": 16,
+        "total_seconds": 413.21,
+        "sec_per_frame": 25.826,
+        "mean_adj_luma_diff": 16.772,
+        "device": "OPTIX / Tesla T4"
+      }
+    }
+  },
+  "stations": [
+    {
+      "id": "V0_OVERVIEW",
+      "title": "Toàn cảnh Khách – Bếp",
+      "short_title": "Toàn cảnh",
+      "loc": [
+        5.45,
+        1.25,
+        1.48
+      ],
+      "tgt": [
+        2.35,
+        5.55,
+        1.22
+      ],
+      "lens": 24.0,
+      "supports_night": true,
+      "supports_lights_off": true,
+      "vfov_deg": 45.7473,
+      "pos_gl": [
+        5.45,
+        1.48,
+        -1.25
+      ],
+      "tgt_gl": [
+        2.35,
+        1.22,
+        -5.55
+      ],
+      "clear_check": true,
+      "hotspots": [
+        {
+          "kind": "nav",
+          "target": "V1_LIVING",
+          "label": "Phòng khách & Ban công",
+          "world": [
+            2.25,
+            3.15,
+            0.92
+          ],
+          "screen_x": 0.2119,
+          "screen_y": 0.6353,
+          "in_front": true,
+          "depth_m": 3.44
+        },
+        {
+          "kind": "nav",
+          "target": "V2_ISLAND",
+          "label": "Tiến tới Đảo bếp",
+          "world": [
+            2.85,
+            5.35,
+            0.95
+          ],
+          "screen_x": 0.5395,
+          "screen_y": 0.5711,
+          "in_front": true,
+          "depth_m": 4.87
+        },
+        {
+          "kind": "nav",
+          "target": "V3_OVEN_FRIDGE",
+          "label": "Lò nướng & Tủ lạnh",
+          "world": [
+            0.45,
+            4.95,
+            1.2
+          ],
+          "screen_x": 0.2874,
+          "screen_y": 0.4979,
+          "in_front": true,
+          "depth_m": 5.93
+        },
+        {
+          "kind": "nav",
+          "target": "V4_COOK_WASH",
+          "label": "Máy rửa chén & Ngăn kéo",
+          "world": [
+            3.95,
+            7.35,
+            0.72
+          ],
+          "screen_x": 0.7676,
+          "screen_y": 0.5959,
+          "in_front": true,
+          "depth_m": 5.86
+        }
+      ]
+    },
+    {
+      "id": "V1_LIVING",
+      "title": "Phòng khách & Ban công TP.HCM",
+      "short_title": "Phòng khách",
+      "loc": [
+        4.48,
+        1.38,
+        1.38
+      ],
+      "tgt": [
+        1.65,
+        3.15,
+        1.34
+      ],
+      "lens": 26.0,
+      "supports_night": true,
+      "supports_lights_off": true,
+      "vfov_deg": 42.5542,
+      "pos_gl": [
+        4.48,
+        1.38,
+        -1.38
+      ],
+      "tgt_gl": [
+        1.65,
+        1.34,
+        -3.15
+      ],
+      "clear_check": true,
+      "hotspots": [
+        {
+          "kind": "nav",
+          "target": "V2_ISLAND",
+          "label": "Đi tới Đảo bếp",
+          "world": [
+            2.48,
+            5.25,
+            0.96
+          ],
+          "screen_x": 0.86,
+          "screen_y": 0.62,
+          "in_front": true,
+          "depth_m": 3.75
+        },
+        {
+          "kind": "nav",
+          "target": "V3_OVEN_FRIDGE",
+          "label": "Lò nướng & Tủ lạnh",
+          "world": [
+            0.55,
+            4.95,
+            1.25
+          ],
+          "screen_x": 0.6303,
+          "screen_y": 0.5166,
+          "in_front": true,
+          "depth_m": 5.23
+        },
+        {
+          "kind": "nav",
+          "target": "V0_OVERVIEW",
+          "label": "Lùi ra Toàn cảnh",
+          "world": [
+            3.35,
+            2.55,
+            0.8
+          ],
+          "screen_x": 0.6789,
+          "screen_y": 0.86,
+          "in_front": true,
+          "depth_m": 1.59
+        }
+      ]
+    },
+    {
+      "id": "V2_ISLAND",
+      "title": "Đảo bếp & Trung tâm bếp",
+      "short_title": "Đảo bếp",
+      "loc": [
+        4.55,
+        4.18,
+        1.38
+      ],
+      "tgt": [
+        2.25,
+        6.45,
+        1.32
+      ],
+      "lens": 28.0,
+      "supports_night": true,
+      "supports_lights_off": true,
+      "vfov_deg": 39.7607,
+      "pos_gl": [
+        4.55,
+        1.38,
+        -4.18
+      ],
+      "tgt_gl": [
+        2.25,
+        1.32,
+        -6.45
+      ],
+      "clear_check": true,
+      "hotspots": [
+        {
+          "kind": "nav",
+          "target": "V3_OVEN_FRIDGE",
+          "label": "Cận cảnh Lò nướng & Tủ lạnh",
+          "world": [
+            0.55,
+            5.42,
+            1.15
+          ],
+          "screen_x": 0.1,
+          "screen_y": 0.54,
+          "in_front": true,
+          "depth_m": 3.72
+        },
+        {
+          "kind": "nav",
+          "target": "V4_COOK_WASH",
+          "label": "Cận cảnh Máy rửa chén & Ngăn kéo",
+          "world": [
+            3.45,
+            7.35,
+            0.78
+          ],
+          "screen_x": 0.9,
+          "screen_y": 0.72,
+          "in_front": true,
+          "depth_m": 3.02
+        },
+        {
+          "kind": "action",
+          "action_id": "ACT_V2_MUG",
+          "label": "Cầm & đặt cốc cà phê",
+          "world": [
+            2.22,
+            5.56,
+            0.93
+          ],
+          "screen_x": 0.3069,
+          "screen_y": 0.7104,
+          "in_front": true,
+          "depth_m": 2.64
+        },
+        {
+          "kind": "sku",
+          "inst": "INST_I-T01-01-01",
+          "label": "Bếp từ Malloca MH03IN",
+          "world": [
+            2.1,
+            7.66,
+            0.88
+          ],
+          "screen_x": 0.6401,
+          "screen_y": 0.6391,
+          "in_front": true,
+          "depth_m": 4.2
+        },
+        {
+          "kind": "sku",
+          "inst": "INST_I-T10-01-01",
+          "label": "Máy hút mùi Häfele",
+          "world": [
+            2.1,
+            7.65,
+            1.8
+          ],
+          "screen_x": 0.6396,
+          "screen_y": 0.3351,
+          "in_front": true,
+          "depth_m": 4.17
+        }
+      ]
+    },
+    {
+      "id": "V3_OVEN_FRIDGE",
+      "title": "Lò nướng, Tủ lạnh & Tủ đồ khô",
+      "short_title": "Lò & Tủ lạnh",
+      "loc": [
+        2.42,
+        3.74,
+        1.28
+      ],
+      "tgt": [
+        0.42,
+        5.02,
+        1.12
+      ],
+      "lens": 24.0,
+      "supports_night": true,
+      "supports_lights_off": false,
+      "vfov_deg": 45.7473,
+      "pos_gl": [
+        2.42,
+        1.28,
+        -3.74
+      ],
+      "tgt_gl": [
+        0.42,
+        1.12,
+        -5.02
+      ],
+      "clear_check": true,
+      "hotspots": [
+        {
+          "kind": "action",
+          "action_id": "ACT_V3_OVEN",
+          "inst": "INST_I-T02-01-01",
+          "label": "Mở / đóng Lò nướng MOV659TC",
+          "world": [
+            0.58,
+            5.4,
+            1.16
+          ],
+          "screen_x": 0.6107,
+          "screen_y": 0.4784,
+          "in_front": true,
+          "depth_m": 2.45
+        },
+        {
+          "kind": "action",
+          "action_id": "ACT_V3_PANTRY",
+          "inst": "INST_I-T41-01-01",
+          "label": "Kéo / đẩy Tủ đồ khô DISPENSA",
+          "world": [
+            0.58,
+            4.95,
+            1.32
+          ],
+          "screen_x": 0.5083,
+          "screen_y": 0.3985,
+          "in_front": true,
+          "depth_m": 2.19
+        },
+        {
+          "kind": "action",
+          "action_id": "ACT_V3_FRIDGE",
+          "inst": "INST_I-T03-01-01",
+          "label": "Mở / đóng Tủ lạnh MF246EBI",
+          "world": [
+            0.58,
+            4.48,
+            1.05
+          ],
+          "screen_x": 0.3746,
+          "screen_y": 0.5596,
+          "in_front": true,
+          "depth_m": 1.96
+        },
+        {
+          "kind": "nav",
+          "target": "V2_ISLAND",
+          "label": "Quay lại Đảo bếp",
+          "world": [
+            1.45,
+            5.75,
+            0.95
+          ],
+          "screen_x": 0.14,
+          "screen_y": 0.8,
+          "in_front": true,
+          "depth_m": 1.92
+        },
+        {
+          "kind": "nav",
+          "target": "V4_COOK_WASH",
+          "label": "Sang Máy rửa chén & Ngăn kéo",
+          "world": [
+            1.85,
+            7.45,
+            0.95
+          ],
+          "screen_x": 0.88,
+          "screen_y": 0.25,
+          "in_front": true,
+          "depth_m": 2.5
+        }
+      ]
+    },
+    {
+      "id": "V4_COOK_WASH",
+      "title": "Máy rửa chén, Ngăn kéo & Bếp nấu",
+      "short_title": "Rửa chén & Ngăn kéo",
+      "loc": [
+        5.18,
+        5.82,
+        1.28
+      ],
+      "tgt": [
+        3.15,
+        7.38,
+        0.68
+      ],
+      "lens": 24.0,
+      "supports_night": true,
+      "supports_lights_off": false,
+      "vfov_deg": 45.7473,
+      "pos_gl": [
+        5.18,
+        1.28,
+        -5.82
+      ],
+      "tgt_gl": [
+        3.15,
+        0.68,
+        -7.38
+      ],
+      "clear_check": true,
+      "hotspots": [
+        {
+          "kind": "action",
+          "action_id": "ACT_V4_DISHWASHER",
+          "inst": "INST_I-T11-01-01",
+          "label": "Mở / đóng Máy rửa chén HDW-FI60AB",
+          "world": [
+            4.35,
+            7.36,
+            0.52
+          ],
+          "screen_x": 0.776,
+          "screen_y": 0.7577,
+          "in_front": true,
+          "depth_m": 1.73
+        },
+        {
+          "kind": "action",
+          "action_id": "ACT_V4_DRAWER",
+          "inst": "INST_I-T42-01-01",
+          "label": "Kéo / đẩy Ngăn kéo OMERO MULTI",
+          "world": [
+            2.67,
+            7.34,
+            0.5
+          ],
+          "screen_x": 0.4284,
+          "screen_y": 0.5369,
+          "in_front": true,
+          "depth_m": 3.02
+        },
+        {
+          "kind": "sku",
+          "inst": "INST_I-T01-01-01",
+          "label": "Bếp từ Malloca MH03IN",
+          "world": [
+            2.1,
+            7.66,
+            0.88
+          ],
+          "screen_x": 0.4218,
+          "screen_y": 0.359,
+          "in_front": true,
+          "depth_m": 3.56
+        },
+        {
+          "kind": "nav",
+          "target": "V2_ISLAND",
+          "label": "Quay lại Đảo bếp",
+          "world": [
+            3.2,
+            5.65,
+            0.92
+          ],
+          "screen_x": 0.1,
+          "screen_y": 0.58,
+          "in_front": true,
+          "depth_m": 1.51
+        },
+        {
+          "kind": "nav",
+          "target": "V3_OVEN_FRIDGE",
+          "label": "Sang Lò nướng & Tủ lạnh",
+          "world": [
+            0.95,
+            5.95,
+            1.15
+          ],
+          "screen_x": 0.1,
+          "screen_y": 0.3,
+          "in_front": true,
+          "depth_m": 3.37
+        }
+      ]
+    }
+  ],
+  "stills": [
+    {
+      "station": "V0_OVERVIEW",
+      "mode": "day",
+      "file": "stills/V0_OVERVIEW_day.webp",
+      "seconds": 27.0
+    },
+    {
+      "station": "V0_OVERVIEW",
+      "mode": "night",
+      "file": "stills/V0_OVERVIEW_night.webp",
+      "seconds": 26.01
+    },
+    {
+      "station": "V0_OVERVIEW",
+      "mode": "night_dim",
+      "file": "stills/V0_OVERVIEW_night_dim.webp",
+      "seconds": 24.3
+    },
+    {
+      "station": "V0_OVERVIEW",
+      "mode": "day_dim",
+      "file": "stills/V0_OVERVIEW_day_dim.webp",
+      "seconds": 20.81
+    },
+    {
+      "station": "V1_LIVING",
+      "mode": "day",
+      "file": "stills/V1_LIVING_day.webp",
+      "seconds": 24.09
+    },
+    {
+      "station": "V1_LIVING",
+      "mode": "night",
+      "file": "stills/V1_LIVING_night.webp",
+      "seconds": 26.16
+    },
+    {
+      "station": "V1_LIVING",
+      "mode": "night_dim",
+      "file": "stills/V1_LIVING_night_dim.webp",
+      "seconds": 24.99
+    },
+    {
+      "station": "V1_LIVING",
+      "mode": "day_dim",
+      "file": "stills/V1_LIVING_day_dim.webp",
+      "seconds": 22.17
+    },
+    {
+      "station": "V2_ISLAND",
+      "mode": "day",
+      "file": "stills/V2_ISLAND_day.webp",
+      "seconds": 23.0
+    },
+    {
+      "station": "V2_ISLAND",
+      "mode": "night",
+      "file": "stills/V2_ISLAND_night.webp",
+      "seconds": 25.52
+    },
+    {
+      "station": "V2_ISLAND",
+      "mode": "night_dim",
+      "file": "stills/V2_ISLAND_night_dim.webp",
+      "seconds": 23.43
+    },
+    {
+      "station": "V2_ISLAND",
+      "mode": "day_dim",
+      "file": "stills/V2_ISLAND_day_dim.webp",
+      "seconds": 20.27
+    },
+    {
+      "station": "V3_OVEN_FRIDGE",
+      "mode": "day",
+      "file": "stills/V3_OVEN_FRIDGE_day.webp",
+      "seconds": 22.09
+    },
+    {
+      "station": "V3_OVEN_FRIDGE",
+      "mode": "night",
+      "file": "stills/V3_OVEN_FRIDGE_night.webp",
+      "seconds": 24.85
+    },
+    {
+      "station": "V4_COOK_WASH",
+      "mode": "day",
+      "file": "stills/V4_COOK_WASH_day.webp",
+      "seconds": 22.23
+    },
+    {
+      "station": "V4_COOK_WASH",
+      "mode": "night",
+      "file": "stills/V4_COOK_WASH_night.webp",
+      "seconds": 23.82
+    }
+  ],
+  "transitions": [
+    {
+      "id": "T_V0_V1",
+      "mode": "day",
+      "from": "V0_OVERVIEW",
+      "to": "V1_LIVING",
+      "frames": 36,
+      "spp": 48,
+      "fwd": "clips/V0_OVERVIEW_to_V1_LIVING_day.mp4",
+      "rev": "clips/V1_LIVING_to_V0_OVERVIEW_day.mp4",
+      "fwd_bytes": 1210159,
+      "rev_bytes": 1203966,
+      "seam_start_mae": 1.923,
+      "seam_end_mae": 1.927,
+      "seconds": 712.0
+    },
+    {
+      "id": "T_V0_V2",
+      "mode": "day",
+      "from": "V0_OVERVIEW",
+      "to": "V2_ISLAND",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V0_OVERVIEW_to_V2_ISLAND_day.mp4",
+      "rev": "clips/V2_ISLAND_to_V0_OVERVIEW_day.mp4",
+      "fwd_bytes": 965093,
+      "rev_bytes": 958102,
+      "seam_start_mae": 2.262,
+      "seam_end_mae": 2.293,
+      "seconds": 483.45
+    },
+    {
+      "id": "T_V1_V2",
+      "mode": "day",
+      "from": "V1_LIVING",
+      "to": "V2_ISLAND",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V1_LIVING_to_V2_ISLAND_day.mp4",
+      "rev": "clips/V2_ISLAND_to_V1_LIVING_day.mp4",
+      "fwd_bytes": 981661,
+      "rev_bytes": 973391,
+      "seam_start_mae": 2.638,
+      "seam_end_mae": 2.293,
+      "seconds": 489.9
+    },
+    {
+      "id": "T_V2_V3",
+      "mode": "day",
+      "from": "V2_ISLAND",
+      "to": "V3_OVEN_FRIDGE",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V2_ISLAND_to_V3_OVEN_FRIDGE_day.mp4",
+      "rev": "clips/V3_OVEN_FRIDGE_to_V2_ISLAND_day.mp4",
+      "fwd_bytes": 803380,
+      "rev_bytes": 775422,
+      "seam_start_mae": 2.293,
+      "seam_end_mae": 2.439,
+      "seconds": 473.86
+    },
+    {
+      "id": "T_V2_V4",
+      "mode": "day",
+      "from": "V2_ISLAND",
+      "to": "V4_COOK_WASH",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V2_ISLAND_to_V4_COOK_WASH_day.mp4",
+      "rev": "clips/V4_COOK_WASH_to_V2_ISLAND_day.mp4",
+      "fwd_bytes": 828420,
+      "rev_bytes": 834421,
+      "seam_start_mae": 2.293,
+      "seam_end_mae": 1.682,
+      "seconds": 478.73
+    },
+    {
+      "id": "T_V3_V4",
+      "mode": "day",
+      "from": "V3_OVEN_FRIDGE",
+      "to": "V4_COOK_WASH",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V3_OVEN_FRIDGE_to_V4_COOK_WASH_day.mp4",
+      "rev": "clips/V4_COOK_WASH_to_V3_OVEN_FRIDGE_day.mp4",
+      "fwd_bytes": 999380,
+      "rev_bytes": 996332,
+      "seam_start_mae": 2.439,
+      "seam_end_mae": 1.682,
+      "seconds": 477.98
+    },
+    {
+      "id": "T_V0_V1",
+      "mode": "night",
+      "from": "V0_OVERVIEW",
+      "to": "V1_LIVING",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V0_OVERVIEW_to_V1_LIVING_night.mp4",
+      "rev": "clips/V1_LIVING_to_V0_OVERVIEW_night.mp4",
+      "fwd_bytes": 820978,
+      "rev_bytes": 817499,
+      "seam_start_mae": 2.038,
+      "seam_end_mae": 2.163,
+      "seconds": 561.83
+    },
+    {
+      "id": "T_V1_V2",
+      "mode": "night",
+      "from": "V1_LIVING",
+      "to": "V2_ISLAND",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V1_LIVING_to_V2_ISLAND_night.mp4",
+      "rev": "clips/V2_ISLAND_to_V1_LIVING_night.mp4",
+      "fwd_bytes": 948526,
+      "rev_bytes": 932188,
+      "seam_start_mae": 2.163,
+      "seam_end_mae": 1.936,
+      "seconds": 561.45
+    },
+    {
+      "id": "T_V2_V3",
+      "mode": "night",
+      "from": "V2_ISLAND",
+      "to": "V3_OVEN_FRIDGE",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V2_ISLAND_to_V3_OVEN_FRIDGE_night.mp4",
+      "rev": "clips/V3_OVEN_FRIDGE_to_V2_ISLAND_night.mp4",
+      "fwd_bytes": 760549,
+      "rev_bytes": 746863,
+      "seam_start_mae": 1.936,
+      "seam_end_mae": 2.008,
+      "seconds": 541.45
+    },
+    {
+      "id": "T_V2_V4",
+      "mode": "night",
+      "from": "V2_ISLAND",
+      "to": "V4_COOK_WASH",
+      "frames": 24,
+      "spp": 48,
+      "fwd": "clips/V2_ISLAND_to_V4_COOK_WASH_night.mp4",
+      "rev": "clips/V4_COOK_WASH_to_V2_ISLAND_night.mp4",
+      "fwd_bytes": 833804,
+      "rev_bytes": 835694,
+      "seam_start_mae": 1.936,
+      "seam_end_mae": 1.4,
+      "seconds": 538.34
+    }
+  ],
+  "actions": [
+    {
+      "id": "ACT_V3_OVEN",
+      "station": "V3_OVEN_FRIDGE",
+      "frames": 24,
+      "spp": 48,
+      "open_mp4": "clips/ACT_V3_OVEN_open.mp4",
+      "close_mp4": "clips/ACT_V3_OVEN_close.mp4",
+      "open_still": "stills/ACT_V3_OVEN_open.webp",
+      "open_bytes": 224994,
+      "close_bytes": 226840,
+      "seam_start_mae": 2.495,
+      "seconds": 508.93,
+      "inst": "INST_I-T02-01-01",
+      "prop": null,
+      "label_open": "Mở lò nướng MOV659TC",
+      "label_close": "Đóng lò nướng MOV659TC"
+    },
+    {
+      "id": "ACT_V3_FRIDGE",
+      "station": "V3_OVEN_FRIDGE",
+      "frames": 24,
+      "spp": 48,
+      "open_mp4": "clips/ACT_V3_FRIDGE_open.mp4",
+      "close_mp4": "clips/ACT_V3_FRIDGE_close.mp4",
+      "open_still": "stills/ACT_V3_FRIDGE_open.webp",
+      "open_bytes": 362676,
+      "close_bytes": 366885,
+      "seam_start_mae": 2.495,
+      "seconds": 533.41,
+      "inst": "INST_I-T03-01-01",
+      "prop": null,
+      "label_open": "Mở tủ lạnh MF246EBI",
+      "label_close": "Đóng tủ lạnh MF246EBI"
+    },
+    {
+      "id": "ACT_V3_PANTRY",
+      "station": "V3_OVEN_FRIDGE",
+      "frames": 24,
+      "spp": 48,
+      "open_mp4": "clips/ACT_V3_PANTRY_open.mp4",
+      "close_mp4": "clips/ACT_V3_PANTRY_close.mp4",
+      "open_still": "stills/ACT_V3_PANTRY_open.webp",
+      "open_bytes": 295807,
+      "close_bytes": 303703,
+      "seam_start_mae": 2.495,
+      "seconds": 516.07,
+      "inst": "INST_I-T41-01-01",
+      "prop": null,
+      "label_open": "Kéo tủ đồ khô DISPENSA",
+      "label_close": "Đóng tủ đồ khô DISPENSA"
+    },
+    {
+      "id": "ACT_V4_DISHWASHER",
+      "station": "V4_COOK_WASH",
+      "frames": 24,
+      "spp": 48,
+      "open_mp4": "clips/ACT_V4_DISHWASHER_open.mp4",
+      "close_mp4": "clips/ACT_V4_DISHWASHER_close.mp4",
+      "open_still": "stills/ACT_V4_DISHWASHER_open.webp",
+      "open_bytes": 327357,
+      "close_bytes": 324531,
+      "seam_start_mae": 1.767,
+      "seconds": 505.72,
+      "inst": "INST_I-T11-01-01",
+      "prop": null,
+      "label_open": "Mở máy rửa chén HDW-FI60AB",
+      "label_close": "Đóng máy rửa chén HDW-FI60AB"
+    },
+    {
+      "id": "ACT_V4_DRAWER",
+      "station": "V4_COOK_WASH",
+      "frames": 24,
+      "spp": 48,
+      "open_mp4": "clips/ACT_V4_DRAWER_open.mp4",
+      "close_mp4": "clips/ACT_V4_DRAWER_close.mp4",
+      "open_still": "stills/ACT_V4_DRAWER_open.webp",
+      "open_bytes": 208125,
+      "close_bytes": 210895,
+      "seam_start_mae": 1.767,
+      "seconds": 511.21,
+      "inst": "INST_I-T42-01-01",
+      "prop": null,
+      "label_open": "Kéo ngăn kéo OMERO MULTI",
+      "label_close": "Đẩy ngăn kéo OMERO MULTI"
+    },
+    {
+      "id": "ACT_V2_MUG",
+      "station": "V2_ISLAND",
+      "frames": 24,
+      "spp": 48,
+      "open_mp4": "clips/ACT_V2_MUG_open.mp4",
+      "close_mp4": "clips/ACT_V2_MUG_close.mp4",
+      "open_still": "stills/ACT_V2_MUG_open.webp",
+      "open_bytes": 181681,
+      "close_bytes": 182078,
+      "seam_start_mae": 2.293,
+      "seconds": 471.74,
+      "inst": null,
+      "prop": "PROP_P50_BE_COFFEE_MUG",
+      "label_open": "Cầm & đặt cốc sang giữa đảo",
+      "label_close": "Đặt lại cốc về vị trí cũ"
+    }
+  ],
+  "known_state_limits_vi": [
+    "Mở/đóng từng thiết bị hoặc chuỗi cầm đặt cốc được dựng ở ánh sáng ban ngày để tránh bùng nổ tổ hợp clip theo cấp số nhân.",
+    "Chế độ bật/tắt đèn áp dụng tại 3 góc chủ đạo: Toàn cảnh, Phòng khách và Đảo bếp.",
+    "Khi mở thiết bị mới, thiết bị đang mở trước đó tự động đóng mượt trước khi chuyển sang thao tác tiếp theo.",
+    "Không có mô phỏng vật lý tự do như Phương án A; tương tác cốc cà phê sử dụng chuỗi clip Cycles dựng trước."
+  ]
+}
