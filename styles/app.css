@@ -1166,6 +1166,14 @@ body[data-active-mode="cinematic"] .mobileJoystick {
   .pillBtn.compact span {
     display: inline;
   }
+  #btnCinBack {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+  }
+  #btnCinBack span {
+    display: none;
+  }
   .hudBottom {
     flex-direction: column;
     align-items: stretch;
